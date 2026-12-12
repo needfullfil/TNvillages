@@ -5,8 +5,8 @@
 <head>
 
   <!-- ===================================== -->
-  <!-- BASIC
-  ===================================== -->
+  <!-- BASIC -->
+  <!-- ===================================== -->
 
   <meta charset="UTF-8" />
 
@@ -21,8 +21,8 @@
   />
 
   <!-- ===================================== -->
-  <!-- SEO
-  ===================================== -->
+  <!-- SEO -->
+  <!-- ===================================== -->
 
   <title>
     {{VILLAGE_NAME}} ({{PINCODE}}) | Tamil Nadu Village Portal
@@ -30,12 +30,12 @@
 
   <meta
     name="description"
-    content="{{VILLAGE_NAME}} Village ({{PINCODE}}), Tamil Nadu, India. Access government services, emergency contacts, village marketplace, education, jobs, digital services, notifications and community resources in one platform."
+    content="{{VILLAGE_NAME}} Village ({{PINCODE}}), Tamil Nadu. Access government services, emergency contacts, village marketplace, education, jobs, digital services, notifications and community resources in one platform."
   />
 
   <meta
     name="keywords"
-    content="{{VILLAGE_NAME}}, {{PINCODE}}, Tamil Nadu Village, Tamil Nadu Village Portal, Tamil Nadu Village Apps, Digital Village, Government Services, Village Marketplace, Education, Jobs, Emergency Services, Village Directory, Vidhwaan"
+    content="{{VILLAGE_NAME}}, {{PINCODE}}, Tamil Nadu Village, Tamil Nadu, TN Village, Village Portal, Digital Village, Government Services, Village Marketplace, Education, Jobs, Emergency Services, Village Directory, Vidhwaan"
   />
 
   <meta
@@ -64,8 +64,8 @@
   />
 
   <!-- ===================================== -->
-  <!-- GEO
-  ===================================== -->
+  <!-- GEO -->
+  <!-- ===================================== -->
 
   <meta
     name="geo.region"
@@ -74,12 +74,12 @@
 
   <meta
     name="geo.placename"
-    content="{{VILLAGE_NAME}}, Tamil Nadu, India"
+    content="{{VILLAGE_NAME}}"
   />
 
   <!-- ===================================== -->
-  <!-- THEME
-  ===================================== -->
+  <!-- THEME -->
+  <!-- ===================================== -->
 
   <meta
     name="theme-color"
@@ -107,8 +107,8 @@
   />
 
   <!-- ===================================== -->
-  <!-- OPEN GRAPH
-  ===================================== -->
+  <!-- OPEN GRAPH -->
+  <!-- ===================================== -->
 
   <meta
     property="og:type"
@@ -156,8 +156,8 @@
   />
 
   <!-- ===================================== -->
-  <!-- TWITTER
-  ===================================== -->
+  <!-- TWITTER -->
+  <!-- ===================================== -->
 
   <meta
     name="twitter:card"
@@ -171,7 +171,7 @@
 
   <meta
     name="twitter:description"
-    content="Village services, government services, emergency contacts, jobs, education and community resources in {{VILLAGE_NAME}}, Tamil Nadu."
+    content="Village services, government services, emergency contacts, jobs, education and community resources."
   />
 
   <meta
@@ -180,8 +180,8 @@
   />
 
   <!-- ===================================== -->
-  <!-- PWA
-  ===================================== -->
+  <!-- PWA -->
+  <!-- ===================================== -->
 
   <link
     rel="manifest"
@@ -213,13 +213,42 @@
     content="{{PINCODE}}"
   />
 
-  <!-- ===================================== -->
-  <!-- STRUCTURED DATA
-  ===================================== -->
+  <meta
+    name="village-id"
+    content="{{VILLAGE_ID}}"
+  />
+
+  <meta
+    name="mandal-id"
+    content="{{MANDAL_ID}}"
+  />
+
+  <meta
+    name="district-id"
+    content="{{DISTRICT_ID}}"
+  />
 
   <!-- ===================================== -->
-  <!-- CSS
-  ===================================== -->
+  <!-- STRUCTURED DATA -->
+  <!-- ===================================== -->
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"{{VILLAGE_NAME}} Village Portal",
+    "url":"https://tamilnadu.vidhwaan.com/{{VILLAGE_FOLDER}}/",
+    "description":"Digital village portal for {{VILLAGE_NAME}}, Tamil Nadu.",
+    "publisher":{
+      "@type":"Organization",
+      "name":"VIDHWAAN"
+    }
+  }
+  </script>
+
+  <!-- ===================================== -->
+  <!-- CSS -->
+  <!-- ===================================== -->
 
   <link
     rel="stylesheet"
@@ -227,8 +256,8 @@
   />
 
   <!-- ===================================== -->
-  <!-- ONESIGNAL
-  ===================================== -->
+  <!-- ONESIGNAL -->
+  <!-- ===================================== -->
 
   <script
     src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"
@@ -263,22 +292,13 @@
 
   </script>
 
-  <!-- GOOGLE ANALYTICS -->
-
+  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-SN4QMRVDYY"></script>
-
   <script>
-
     window.dataLayer = window.dataLayer || [];
-
-    function gtag(){
-      dataLayer.push(arguments);
-    }
-
+    function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-SN4QMRVDYY');
-
   </script>
 
 </head>
@@ -286,8 +306,23 @@
 <body>
 
   <!-- ===================================== -->
+  <!-- BACK BUTTON -->
+  <!-- ===================================== -->
+
+  <button
+    id="backButton"
+    class="backButton"
+    type="button"
+    aria-label="Go back"
+    title="Go back"
+  >
+    ←
+  </button>
+
+  <!-- ===================================== -->
   <!-- BACKGROUND -->
   <!-- ===================================== -->
+
 
   <!-- ===================================== -->
   <!-- APP -->
@@ -361,14 +396,10 @@
             Vidhwaan Digital Office - {{VILLAGE_NAME}}
           </h2>
 
-          <p class="digitalOfficeDescription" lang="ta">
+          <p class="digitalOfficeDescription">
             உங்கள் உள்ளூர் Vidhwaan Digital Office.
-
-            Vidhwaan என்பது கிராமத்திலிருந்து உலகளாவிய அளவில்
-            சேவைகளை வழங்கும் தொழில்நுட்ப நிறுவனம்.
-
-            உங்கள் வணிகம் மற்றும் தொழில்நுட்பத் தேவைகளுக்கு
-            எங்களைத் தொடர்புகொள்ளுங்கள்.
+            Vidhwaan என்பது கிராமங்களிலிருந்து உலகளவில் சேவையாற்றும் ஒரு உலகளாவிய தொழில்நுட்ப நிறுவனம்.
+            உங்கள் வணிகம் மற்றும் தொழில்நுட்பத் தேவைகளுக்கு எங்களைத் தொடர்புகொள்ளுங்கள்.
           </p>
 
           <div class="digitalOfficeContact">
@@ -404,6 +435,35 @@
 
           </div>
 
+          <!-- ================================= -->
+          <!-- VILLAGE / MANDAL / DISTRICT IDS -->
+          <!-- ================================= -->
+
+          <div class="digitalOfficeIds">
+
+            <div class="digitalOfficeId">
+              <span class="digitalOfficeIdLabel">
+                Village ID
+              </span>
+              <strong>{{VILLAGE_ID}}</strong>
+            </div>
+
+            <div class="digitalOfficeId">
+              <span class="digitalOfficeIdLabel">
+                Mandal ID
+              </span>
+              <strong>{{MANDAL_ID}}</strong>
+            </div>
+
+            <div class="digitalOfficeId">
+              <span class="digitalOfficeIdLabel">
+                District ID
+              </span>
+              <strong>{{DISTRICT_ID}}</strong>
+            </div>
+
+          </div>
+
         </div>
 
       </div>
@@ -431,6 +491,7 @@
     <!-- ================================= -->
     <!-- VIDEOS -->
     <!-- ================================= -->
+
 
     <!-- ================================= -->
     <!-- APPS -->
