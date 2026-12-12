@@ -1139,94 +1139,14 @@ jobs:
           git config user.email \
             "41898282+github-actions[bot]@users.noreply.github.com"
 
-          node <<'NODE'
-          const { execFileSync } = require("child_process");
+          # Stage all generated files, protected files and cleanup deletions.
+          # Exclude temporary protection manifests.
+          # This avoids loading a huge git status result into a Node.js buffer.
+          git add -A -- . \
+            ':(exclude)vidhwaan-village-targets.json' \
+            ':(exclude)vidhwaan-root-targets.json'
 
-          const status = execFileSync(
-            "git",
-            ["status", "--porcelain", "-z"],
-            { encoding: "utf8" }
-          );
-
-          const entries = status.split("\0").filter(Boolean);
-
-          const allowedRoot = new Set([
-            "template.html",
-            "market.html",
-            "manifest.json",
-            "sw.js",
-            "apps.json",
-            "index.html",
-            "app.js",
-            "search.js",
-            "main.css",
-            "styles.css",
-            "market.js",
-            "market.css"
-          ]);
-
-          const pathsToStage = new Set();
-
-          for (const entry of entries) {
-            const filename = entry.slice(3);
-
-            if (!filename) {
-              continue;
-            }
-
-            if (filename.startsWith(".github/")) {
-              pathsToStage.add(filename);
-              continue;
-            }
-
-            if (filename === "scripts/protect.js") {
-              pathsToStage.add(filename);
-              continue;
-            }
-
-            if (allowedRoot.has(filename)) {
-              pathsToStage.add(filename);
-              continue;
-            }
-
-            if (
-              filename === "vidhwaan-village-targets.json" ||
-              filename === "vidhwaan-root-targets.json"
-            ) {
-              continue;
-            }
-
-            const parts = filename.split("/");
-
-            if (
-              parts.length >= 2 &&
-              parts[0] &&
-              !parts[0].startsWith(".") &&
-              !parts.some(
-                part =>
-                  part.startsWith(".") ||
-                  part.endsWith(".tmp") ||
-                  part.includes("generation-tmp")
-              )
-            ) {
-              pathsToStage.add(filename);
-            }
-          }
-
-          const paths = [...pathsToStage];
-
-          if (paths.length === 0) {
-            console.log("No intended changes found.");
-            process.exit(0);
-          }
-
-          execFileSync("git", ["add", "--", ...paths], {
-            stdio: "inherit"
-          });
-
-          console.log(`Explicitly staged ${paths.length} paths.`);
-
-          NODE
+          echo "All intended repository changes staged."
 
           git diff --cached --check
 
@@ -1234,8 +1154,6 @@ jobs:
             echo "No changes to commit."
             exit 0
           fi
-
-          git status --short
 
           git commit -m \
             "Generate and protect selected village applications"
