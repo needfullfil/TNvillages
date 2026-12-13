@@ -1,1 +1,2679 @@
-const _0xcdbb84=_0x2cb1;(function(_0x24ab2d,_0x5d2be4){const _0x3c2062=_0x2cb1,_0x4c51a6=_0x24ab2d();while(!![]){try{const _0x48983e=parseInt(_0x3c2062(0x23d))/0x1*(-parseInt(_0x3c2062(0x216))/0x2)+parseInt(_0x3c2062(0x1b4))/0x3+-parseInt(_0x3c2062(0x2ee))/0x4+-parseInt(_0x3c2062(0x257))/0x5*(parseInt(_0x3c2062(0x22e))/0x6)+parseInt(_0x3c2062(0x2b9))/0x7*(-parseInt(_0x3c2062(0x260))/0x8)+parseInt(_0x3c2062(0x2f9))/0x9+parseInt(_0x3c2062(0x2e7))/0xa;if(_0x48983e===_0x5d2be4)break;else _0x4c51a6['push'](_0x4c51a6['shift']());}catch(_0x5022b9){_0x4c51a6['push'](_0x4c51a6['shift']());}}}(_0x575b,0xb55de));const API_BASE='https://'+_0xcdbb84(0x14c)+'-frog-c0'+_0xcdbb84(0x285)+'rtiesgro'+_0xcdbb84(0x20f)+_0xcdbb84(0x208)+'v',R2_BASE=_0xcdbb84(0x2db)+_0xcdbb84(0x2c1)+_0xcdbb84(0x252)+_0xcdbb84(0x1f8),API_CREATE_PAYMENT=API_BASE+(_0xcdbb84(0x247)+'payment'),API_ADD=API_BASE+(_0xcdbb84(0x1af)+'m'),DAILY_ITEM_LIMIT=0x14;function getDailyCount(_0x27572d){const _0x536548=_0xcdbb84,_0x565bc7={};_0x565bc7[_0x536548(0x1a3)]=_0x536548(0x1aa)+_0x536548(0x215);const _0x18961e='market_l'+_0x536548(0x193)+_0x27572d,_0xac7bfc=new Date()['toLocale'+_0x536548(0x1f1)+'ng'](_0x536548(0x212),_0x565bc7);let _0x3cbdc5=JSON[_0x536548(0x292)](localStorage[_0x536548(0x28d)](_0x18961e)||_0x536548(0x23e)+'\x22\x22,\x22coun'+'t\x22:0}');return _0x3cbdc5[_0x536548(0x1f4)]!==_0xac7bfc&&(_0x3cbdc5={'date':_0xac7bfc,'count':0x0},localStorage['setItem'](_0x18961e,JSON[_0x536548(0x2a0)+'y'](_0x3cbdc5))),_0x3cbdc5['count'];}function increaseDailyCount(_0x1ae846){const _0x1a3480=_0xcdbb84,_0xdbd46c={};_0xdbd46c[_0x1a3480(0x1a3)]=_0x1a3480(0x1aa)+_0x1a3480(0x215);const _0x187864=_0x1a3480(0x273)+'imit_'+_0x1ae846,_0x1e2ffa=new Date()[_0x1a3480(0x287)+_0x1a3480(0x1f1)+'ng'](_0x1a3480(0x212),_0xdbd46c);let _0x2b79af=JSON[_0x1a3480(0x292)](localStorage[_0x1a3480(0x28d)](_0x187864)||_0x1a3480(0x23e)+_0x1a3480(0x201)+'t\x22:0}');_0x2b79af[_0x1a3480(0x1f4)]!==_0x1e2ffa&&(_0x2b79af={'date':_0x1e2ffa,'count':0x0}),_0x2b79af[_0x1a3480(0x2ac)]++,localStorage[_0x1a3480(0x17d)](_0x187864,JSON[_0x1a3480(0x2a0)+'y'](_0x2b79af));}function _0x2cb1(_0x31f074,_0x2fc4a3){_0x31f074=_0x31f074-0x127;const _0x575b20=_0x575b();let _0x2cb1d6=_0x575b20[_0x31f074];if(_0x2cb1['zAzrNX']===undefined){var _0x261edf=function(_0x58bd90){const _0x421fdf='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x518907='',_0x474e1b='';for(let _0x487c8b=0x0,_0x46252b,_0x5b74c8,_0x3fea64=0x0;_0x5b74c8=_0x58bd90['charAt'](_0x3fea64++);~_0x5b74c8&&(_0x46252b=_0x487c8b%0x4?_0x46252b*0x40+_0x5b74c8:_0x5b74c8,_0x487c8b++%0x4)?_0x518907+=String['fromCharCode'](0xff&_0x46252b>>(-0x2*_0x487c8b&0x6)):0x0){_0x5b74c8=_0x421fdf['indexOf'](_0x5b74c8);}for(let _0x456328=0x0,_0x4f098a=_0x518907['length'];_0x456328<_0x4f098a;_0x456328++){_0x474e1b+='%'+('00'+_0x518907['charCodeAt'](_0x456328)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x474e1b);};_0x2cb1['tYAqFB']=_0x261edf,_0x2cb1['yrORAy']={},_0x2cb1['zAzrNX']=!![];}const _0x4c0fcb=_0x575b20[0x0];_0x2cb1['rjqOmB']!==_0x4c0fcb&&(_0x2cb1['yrORAy']={},_0x2cb1['rjqOmB']=_0x4c0fcb);const _0x6560b9=_0x2cb1['yrORAy'][_0x31f074];return _0x6560b9===undefined?(_0x2cb1d6=_0x2cb1['tYAqFB'](_0x2cb1d6),_0x2cb1['yrORAy'][_0x31f074]=_0x2cb1d6):_0x2cb1d6=_0x6560b9,_0x2cb1d6;}const _0x46252b={};_0x46252b[_0xcdbb84(0x254)]=[],_0x46252b[_0xcdbb84(0x2c4)+_0xcdbb84(0x145)]=[],_0x46252b[_0xcdbb84(0x2c8)+_0xcdbb84(0x202)]=_0xcdbb84(0x2aa),_0x46252b[_0xcdbb84(0x2f6)+_0xcdbb84(0x28b)+'y']=_0xcdbb84(0x2aa),_0x46252b['sliderIn'+_0xcdbb84(0x191)]=0x0,_0x46252b[_0xcdbb84(0x1be)+'arted']=!0x1,_0x46252b['refreshi'+'ng']=!0x1,_0x46252b[_0xcdbb84(0x26f)+_0xcdbb84(0x296)]=!0x1,_0x46252b['liveLoca'+'tion']=null,_0x46252b[_0xcdbb84(0x277)+_0xcdbb84(0x2d5)]=null,_0x46252b['autoRefr'+_0xcdbb84(0x1e1)]=null,_0x46252b[_0xcdbb84(0x205)+'ageEtag']='';const state=_0x46252b;function normalizeItem(_0x1eaf08){const _0x1940d5=_0xcdbb84;return{'id':_0x1eaf08['i']||'','name':_0x1eaf08['n']||'','category':'j'===_0x1eaf08['k']?_0x1940d5(0x2a8):'fr'===_0x1eaf08['k']?_0x1940d5(0x2a9):'s'===_0x1eaf08['k']?_0x1940d5(0x242):'g'===_0x1eaf08['k']?'grocery':'gd'===_0x1eaf08['k']?_0x1940d5(0x238):_0x1940d5(0x2aa),'price':Number(_0x1eaf08['p']||0x0),'unit':_0x1eaf08['u']||'','total':Number(_0x1eaf08['q']||0x0),'shop':_0x1eaf08['s']||'','whatsapp':_0x1eaf08['w']||'','video':_0x1eaf08['y']||'','delivery':Number(_0x1eaf08['d']||0x0),'created_at':Number(_0x1eaf08['t']||0x0)};}function getVillage(){const _0x195a51=_0xcdbb84,_0x1a3351=location['pathname'][_0x195a51(0x1f9)]('/')[_0x195a51(0x1e5)](Boolean);if(!_0x1a3351[_0x195a51(0x20e)])throw new Error(_0x195a51(0x1ac)+_0x195a51(0x198)+'d');return _0x1a3351[0x0]['trim']()[_0x195a51(0x2ca)+_0x195a51(0x218)]();}const els={'backBtn':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x25b)),'addBtn':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)]('addBtn'),'floatingRefresh':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x16b)+_0xcdbb84(0x2cf)),'addModal':document['getEleme'+'ntById'](_0xcdbb84(0x2d9)),'cancelItem':document[_0xcdbb84(0x274)+'ntById'](_0xcdbb84(0x21b)+'em'),'closeModalTop':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x249)+'alTop'),'submitItem':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x155)+'em'),'items':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x1b0)),'search':document['getEleme'+_0xcdbb84(0x138)]('search'),'categories':document['getEleme'+'ntById'](_0xcdbb84(0x29b)+'es'),'addCategories':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)]('addCateg'+'ories'),'toast':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)]('toast'),'slides':document['getEleme'+_0xcdbb84(0x138)](_0xcdbb84(0x276)),'sliderDots':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x13e)+'ts'),'globalLoader':document[_0xcdbb84(0x274)+'ntById'](_0xcdbb84(0x27a)+_0xcdbb84(0x2a1)),'offlineBar':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x211)+'ar'),'liveText':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x1f3)),'pullIndicator':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x2c3)+_0xcdbb84(0x2c6)),'name':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x139)),'price':document['getEleme'+_0xcdbb84(0x138)](_0xcdbb84(0x2d6)),'unit':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x17b)),'qty':document['getEleme'+_0xcdbb84(0x138)](_0xcdbb84(0x256)),'time':document[_0xcdbb84(0x274)+'ntById'](_0xcdbb84(0x15f)),'shop':document['getEleme'+'ntById'](_0xcdbb84(0x2f1)),'whatsapp':document['getEleme'+_0xcdbb84(0x138)](_0xcdbb84(0x2fa)),'video':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x18d)),'orderModal':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x2e8)+'al'),'closeOrderModal':document['getEleme'+'ntById'](_0xcdbb84(0x12b)+_0xcdbb84(0x1ae)),'cancelOrderBtn':document['getEleme'+'ntById'](_0xcdbb84(0x21c)+'derBtn'),'confirmOrderBtn':document[_0xcdbb84(0x274)+'ntById'](_0xcdbb84(0x2fc)+_0xcdbb84(0x1b1)),'orderImage':document['getEleme'+_0xcdbb84(0x138)](_0xcdbb84(0x2cd)+'ge'),'orderName':document[_0xcdbb84(0x274)+'ntById'](_0xcdbb84(0x127)+'e'),'orderUnit':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x267)+'t'),'orderPrice':document[_0xcdbb84(0x274)+'ntById'](_0xcdbb84(0x129)+'ce'),'orderDelivery':document['getEleme'+'ntById'](_0xcdbb84(0x151)+_0xcdbb84(0x21a)),'orderTotal':document[_0xcdbb84(0x274)+'ntById']('orderTot'+'al'),'customerName':document['getEleme'+_0xcdbb84(0x138)](_0xcdbb84(0x2c7)+'Name'),'customerPhone':document['getEleme'+_0xcdbb84(0x138)](_0xcdbb84(0x2c7)+_0xcdbb84(0x2dd)),'customerAddress':document['getEleme'+_0xcdbb84(0x138)]('customer'+'Address'),'liveLocationBtn':document[_0xcdbb84(0x274)+_0xcdbb84(0x138)](_0xcdbb84(0x2ba)+_0xcdbb84(0x14e)),'orderQty':document['getEleme'+'ntById']('orderQty')};async function init(){const _0x3eb5e7=_0xcdbb84;els[_0x3eb5e7(0x29b)+'es'][_0x3eb5e7(0x20d)+_0x3eb5e7(0x1c6)](_0x3eb5e7(0x203),_0x2fd2e0=>{const _0x288964=_0x3eb5e7,_0x57930c=_0x2fd2e0['target'][_0x288964(0x1fb)](_0x288964(0x169));_0x57930c&&(haptic(),document[_0x288964(0x2b0)+_0x288964(0x1cd)](_0x288964(0x169))[_0x288964(0x147)](_0x2198eb=>_0x2198eb['classLis'+'t'][_0x288964(0x13a)](_0x288964(0x23a))),_0x57930c[_0x288964(0x12d)+'t']['add'](_0x288964(0x23a)),state[_0x288964(0x2c8)+_0x288964(0x202)]=_0x57930c[_0x288964(0x291)][_0x288964(0x1c3)],applyFilters());}),bindUI(),els[_0x3eb5e7(0x235)+_0x3eb5e7(0x128)][_0x3eb5e7(0x20d)+_0x3eb5e7(0x1c6)](_0x3eb5e7(0x203),_0x422a67=>{const _0x38dee4=_0x3eb5e7,_0x109302=_0x422a67[_0x38dee4(0x227)][_0x38dee4(0x1fb)](_0x38dee4(0x262));_0x109302&&(haptic(),document[_0x38dee4(0x2b0)+_0x38dee4(0x1cd)](_0x38dee4(0x262))[_0x38dee4(0x147)](_0x34dddc=>_0x34dddc[_0x38dee4(0x12d)+'t'][_0x38dee4(0x13a)]('active')),_0x109302[_0x38dee4(0x12d)+'t'][_0x38dee4(0x272)]('active'),state[_0x38dee4(0x2f6)+_0x38dee4(0x28b)+'y']=_0x109302[_0x38dee4(0x291)][_0x38dee4(0x1e7)]);}),renderSkeletons(),setupOfflineDetection(),setupPullRefresh(),setupGlobalDelegation(),await loadItems(),state[_0x3eb5e7(0x205)+_0x3eb5e7(0x19c)]=await getVillageEtag(),startSlider(),startAutoRefresh();}function on(_0x2127de,_0xf12c4e,_0x115d4b){const _0x4eae9c=_0xcdbb84;_0x2127de&&_0x2127de[_0x4eae9c(0x20d)+_0x4eae9c(0x1c6)](_0xf12c4e,_0x115d4b);}function bindUI(){const _0x30daa2=_0xcdbb84;on(els['backBtn'],'click',goBack),on(els[_0x30daa2(0x17c)],_0x30daa2(0x203),openAddModal),on(els[_0x30daa2(0x155)+'em'],'click',handleAddItem),on(els[_0x30daa2(0x21b)+'em'],'click',closeAddModal),on(els['closeMod'+'alTop'],_0x30daa2(0x203),closeAddModal),on(els['floating'+_0x30daa2(0x2cf)],_0x30daa2(0x203),refreshItems),on(els[_0x30daa2(0x1e4)],_0x30daa2(0x1c1),applyFilters),on(els['closeOrd'+_0x30daa2(0x1ae)],_0x30daa2(0x203),closeOrderModal),on(els[_0x30daa2(0x21c)+'derBtn'],_0x30daa2(0x203),closeOrderModal),on(els[_0x30daa2(0x2fc)+'rderBtn'],_0x30daa2(0x203),processOrder),on(els[_0x30daa2(0x2f4)],_0x30daa2(0x1c1),updateOrderTotal),on(els[_0x30daa2(0x2ba)+_0x30daa2(0x14e)],_0x30daa2(0x203),captureLiveLocation),window[_0x30daa2(0x20d)+_0x30daa2(0x1c6)]('keydown',_0x3870a6=>{const _0x32c987=_0x30daa2;_0x32c987(0x170)===_0x3870a6[_0x32c987(0x135)]&&els[_0x32c987(0x2d9)]&&!els[_0x32c987(0x2d9)][_0x32c987(0x12d)+'t'][_0x32c987(0x299)]('hidden')&&closeAddModal();}),on(els[_0x30daa2(0x2d9)],_0x30daa2(0x203),_0x49f10b=>{const _0x980c20=_0x30daa2;_0x49f10b[_0x980c20(0x227)]===els[_0x980c20(0x2d9)]&&closeAddModal();});}function setupGlobalDelegation(){const _0x377b0c=_0xcdbb84;document['addEvent'+_0x377b0c(0x1c6)]('click',async _0x382b10=>{const _0x2663e9=_0x377b0c,_0x2b20a5=_0x382b10[_0x2663e9(0x227)]['closest']('[data-or'+_0x2663e9(0x2f0));if(_0x2b20a5)return haptic(),void await handleOrder(_0x2b20a5);const _0x349467=_0x382b10[_0x2663e9(0x227)][_0x2663e9(0x1fb)](_0x2663e9(0x164)+_0x2663e9(0x18c));if(_0x349467){haptic();const _0x365d3e=document[_0x2663e9(0x274)+_0x2663e9(0x138)]('videoMod'+'al'),_0x14fd02=document['getEleme'+_0x2663e9(0x138)]('videoFra'+'me'),_0x3e3349=_0x349467[_0x2663e9(0x291)][_0x2663e9(0x18d)];if(!_0x365d3e||!_0x14fd02||!_0x3e3349)return;return _0x14fd02[_0x2663e9(0x1d0)]=_0x2663e9(0x2db)+_0x2663e9(0x2ea)+_0x2663e9(0x146)+_0x2663e9(0x28c)+_0x3e3349+('?autopla'+_0x2663e9(0x2fb)+_0x2663e9(0x1b9)+_0x2663e9(0x1d2)+'enablejs'+_0x2663e9(0x25f)),clearTimeout(window[_0x2663e9(0x176)+_0x2663e9(0x2be)]),window['__videoT'+_0x2663e9(0x2be)]=setTimeout(closeVideoModal,0x2bf20),_0x365d3e[_0x2663e9(0x12d)+'t'][_0x2663e9(0x13a)](_0x2663e9(0x1b2)),void document[_0x2663e9(0x2da)][_0x2663e9(0x12d)+'t'][_0x2663e9(0x272)]('modal-op'+'en');}});}function goBack(){const _0x265310=_0xcdbb84;document[_0x265310(0x246)]?history[_0x265310(0x131)]():location[_0x265310(0x1a0)]='../index'+_0x265310(0x1b3);}async function refreshItems(){const _0xe4dd7c=_0xcdbb84;state['refreshi'+'ng']||(state['refreshi'+'ng']=!0x0,haptic(),renderSkeletons(),await loadItems(),state[_0xe4dd7c(0x205)+_0xe4dd7c(0x19c)]=await getVillageEtag(),state[_0xe4dd7c(0x179)+'ng']=!0x1);}async function loadItems(){const _0x2d8b00=_0xcdbb84;if(!state[_0x2d8b00(0x26f)+'tems']){state['loadingI'+_0x2d8b00(0x296)]=!0x0;try{const _0x56ca05={};_0x56ca05[_0x2d8b00(0x1f5)]=_0x2d8b00(0x280);const _0x395d9c=getVillage(),_0x3fa489=await fetch(R2_BASE+('/village'+'s/')+_0x395d9c+_0x2d8b00(0x2e4),_0x56ca05);if(0x194===_0x3fa489[_0x2d8b00(0x182)])return state[_0x2d8b00(0x254)]=[],void applyFilters();if(!_0x3fa489['ok'])throw new Error(_0x2d8b00(0x12f)+_0x2d8b00(0x168)+'tems');const _0x33984a=await _0x3fa489[_0x2d8b00(0x2c0)]();state[_0x2d8b00(0x254)]=Array[_0x2d8b00(0x288)](_0x33984a)?_0x33984a['map'](normalizeItem):[],applyFilters();}catch(_0x483ed4){console['error'](_0x483ed4),state[_0x2d8b00(0x254)]=[],applyFilters();}finally{state[_0x2d8b00(0x26f)+_0x2d8b00(0x296)]=!0x1;}}}async function getVillageEtag(){const _0x55d856=_0xcdbb84;try{const _0x19065e=getVillage(),_0x626052={};return _0x626052['method']=_0x55d856(0x185),_0x626052[_0x55d856(0x1f5)]=_0x55d856(0x280),(await fetch(R2_BASE+(_0x55d856(0x28a)+'s/')+_0x19065e+_0x55d856(0x2e4),_0x626052))[_0x55d856(0x259)][_0x55d856(0x1b5)](_0x55d856(0x29d))||'';}catch{return'';}}function applyFilters(){const _0x1d4567=_0xcdbb84,_0x5bb85f=els['search'][_0x1d4567(0x1da)][_0x1d4567(0x152)]()[_0x1d4567(0x2ca)+'ase']();let _0x14bad6=[...state[_0x1d4567(0x254)]];_0x14bad6=_0x5bb85f?_0x14bad6['filter'](_0x3bd504=>_0x3bd504[_0x1d4567(0x139)][_0x1d4567(0x2ca)+_0x1d4567(0x218)]()[_0x1d4567(0x210)](_0x5bb85f)):_0x14bad6['filter'](_0x171f3d=>_0x171f3d['category']===state[_0x1d4567(0x2c8)+_0x1d4567(0x202)]),_0x14bad6[_0x1d4567(0x192)]((_0x182134,_0x131414)=>Number(_0x131414[_0x1d4567(0x2c9)]||0x0)!==Number(_0x182134[_0x1d4567(0x2c9)]||0x0)?Number(_0x131414['total']||0x0)-Number(_0x182134[_0x1d4567(0x2c9)]||0x0):Number(_0x182134[_0x1d4567(0x2d6)]||0x0)-Number(_0x131414[_0x1d4567(0x2d6)]||0x0)),state['filtered'+_0x1d4567(0x145)]=_0x14bad6,updateLiveText(),renderItems(_0x14bad6);}function updateLiveText(){const _0x572417=_0xcdbb84,_0xe1fe61=state[_0x572417(0x254)][_0x572417(0x20e)];els['liveText'][_0x572417(0x161)+'t']=_0xe1fe61+(_0x572417(0x22c)+_0x572417(0x275)+_0x572417(0x1ec)+'ow');}function renderSkeletons(){const _0xe4d887=_0xcdbb84;els[_0xe4d887(0x1b0)][_0xe4d887(0x15d)+'L']=Array(0x6)[_0xe4d887(0x204)](_0xe4d887(0x2ad)+'div\x20clas'+_0xe4d887(0x18a)+_0xe4d887(0x239)+_0xe4d887(0x207)+_0xe4d887(0x16c)+_0xe4d887(0x194)+_0xe4d887(0x2a4)+'s=\x22skele'+_0xe4d887(0x2a6)+_0xe4d887(0x2e5)+_0xe4d887(0x2ab)+_0xe4d887(0x2f3)+_0xe4d887(0x221)+'t:180px;'+_0xe4d887(0x258)+_0xe4d887(0x2b1)+'der-radi'+_0xe4d887(0x20b)+_0xe4d887(0x258)+'\x20\x20\x20\x22\x0a\x20\x20\x20'+_0xe4d887(0x173)+'div>\x0a\x0a\x20\x20'+_0xe4d887(0x23c)+_0xe4d887(0x269)+_0xe4d887(0x1bf)+_0xe4d887(0x183)+_0xe4d887(0x2af)+'\x20\x20\x20\x20\x20\x20\x20\x20'+_0xe4d887(0x2b3)+_0xe4d887(0x2f3)+_0xe4d887(0x2e3)+_0xe4d887(0x140)+'\x0a\x20\x20\x20\x20\x20\x20\x20'+_0xe4d887(0x2c2)+_0xe4d887(0x1dc)+_0xe4d887(0x27d)+'\x20\x20\x20\x20\x20\x20\x20\x20'+'\x22\x0a\x20\x20\x20\x20\x20\x20'+'\x20\x20></div'+_0xe4d887(0x1d4)+_0xe4d887(0x219)+_0xe4d887(0x2f3)+_0xe4d887(0x1ee)+'\x22skeleto'+_0xe4d887(0x2e9)+'\x20\x20\x20\x20\x20sty'+'le=\x22\x0a\x20\x20\x20'+_0xe4d887(0x2f3)+_0xe4d887(0x248)+'14px;\x0a\x20\x20'+_0xe4d887(0x2f3)+_0xe4d887(0x156)+_0xe4d887(0x206)+'x;\x0a\x20\x20\x20\x20\x20'+'\x20\x20\x20\x20\x20\x20\x20w'+_0xe4d887(0x1a4)+_0xe4d887(0x29f)+_0xe4d887(0x224)+'\x20\x20\x20\x20\x20\x20><'+'/div>\x0a\x0a\x20'+_0xe4d887(0x293)+_0xe4d887(0x2e0))['join']('');}function renderItems(_0x14fe16){const _0x320bd3=_0xcdbb84;try{if(!Array[_0x320bd3(0x288)](_0x14fe16))return void(els[_0x320bd3(0x1b0)]['innerHTM'+'L']='');if(!_0x14fe16[_0x320bd3(0x20e)])return void(els[_0x320bd3(0x1b0)][_0x320bd3(0x15d)+'L']=_0x320bd3(0x12e)+'\x20\x20<div\x20c'+_0x320bd3(0x17f)+'rd\x20item-'+_0x320bd3(0x1cc)+_0x320bd3(0x244)+_0x320bd3(0x15e)+_0x320bd3(0x222)+_0x320bd3(0x2f3)+'🍲\x20No\x20fre'+_0x320bd3(0x1ff)+'\x20today\x0a\x20'+_0x320bd3(0x2f3)+_0x320bd3(0x148)+_0x320bd3(0x2f3)+_0x320bd3(0x19e)+_0x320bd3(0x220)+_0x320bd3(0x217)+_0x320bd3(0x177)+_0x320bd3(0x2f3)+_0x320bd3(0x237)+_0x320bd3(0x2bb)+'\x20add\x20one'+'.\x0a\x20\x20\x20\x20\x20\x20'+_0x320bd3(0x167)+_0x320bd3(0x12e)+'\x20\x20</div>'+_0x320bd3(0x12e));els[_0x320bd3(0x1b0)]['innerHTM'+'L']=_0x14fe16['map'](_0x1aad65=>{const _0x2cdb62=_0x320bd3,_0x359c87=getYouTubeId(_0x1aad65[_0x2cdb62(0x18d)]);return _0x2cdb62(0x24c)+_0x2cdb62(0x17f)+_0x2cdb62(0x2b2)+_0x2cdb62(0x2d3)+'=\x22'+_0x1aad65['id']+(_0x2cdb62(0x16f)+_0x2cdb62(0x1a6)+'\x22food-im'+_0x2cdb62(0x24f)+_0x2cdb62(0x26b)+_0x2cdb62(0x2d8)+_0x2cdb62(0x175)+_0x2cdb62(0x1d5)+_0x2cdb62(0x14b)+_0x2cdb62(0x1f7)+'\x22')+(_0x359c87?_0x2cdb62(0x2db)+_0x2cdb62(0x2bf)+_0x2cdb62(0x146)+_0x2cdb62(0x250)+_0x359c87+(_0x2cdb62(0x290)+_0x2cdb62(0x2e1)):_0x2cdb62(0x2db)+'picsum.p'+_0x2cdb62(0x1c7)+'0/500?fo'+'od')+_0x2cdb62(0x2b5)+(_0x359c87?_0x2cdb62(0x1e6)+_0x2cdb62(0x149)+_0x359c87+'\x22':'')+'\x0a\x0aalt=\x22'+escapeHtml(_0x1aad65[_0x2cdb62(0x139)])+(_0x2cdb62(0x16e)+_0x2cdb62(0x1cf)+'iv\x20class'+_0x2cdb62(0x26d)+_0x2cdb62(0x17a)+_0x2cdb62(0x2a2)+_0x2cdb62(0x21d)+_0x2cdb62(0x1d6))+escapeHtml(_0x1aad65[_0x2cdb62(0x139)])+(_0x2cdb62(0x2a7)+'\x0a<div\x20cl'+_0x2cdb62(0x25a)+'d-sub-ro'+'w\x22>\x0a\x0a<di'+'v\x20class='+_0x2cdb62(0x162)+_0x2cdb62(0x186)+_0x2cdb62(0x297))+_0x1aad65[_0x2cdb62(0x2d6)]+(_0x2cdb62(0x2ae)+_0x2cdb62(0x150)+_0x2cdb62(0x23f)+_0x2cdb62(0x298)+_0x2cdb62(0x1b7))+escapeHtml(_0x1aad65[_0x2cdb62(0x17b)])+(_0x2cdb62(0x1a5)+_0x2cdb62(0x2b7)+_0x2cdb62(0x25c)+_0x2cdb62(0x1a1)+'\x20class=\x22'+'food-met'+_0x2cdb62(0x1f2)+'v\x20class='+_0x2cdb62(0x1ef)+_0x2cdb62(0x174))+formatItemTime(_0x1aad65['created_'+'at'])+(_0x2cdb62(0x153)+'\x0a\x0a<div\x20c'+_0x2cdb62(0x289)+_0x2cdb62(0x27c)+'>\x0a\x0a🚚\x20')+_0x1aad65['delivery']+(_0x2cdb62(0x196)+'div>\x0a\x0a</'+_0x2cdb62(0x1cf)+'iv\x20class'+_0x2cdb62(0x22f)+_0x2cdb62(0x157)+_0x2cdb62(0x1ab))+escapeHtml(_0x1aad65[_0x2cdb62(0x2f1)])+(_0x2cdb62(0x153)+_0x2cdb62(0x1dd)+'n\x0a\x0aclass'+'=\x22premiu'+_0x2cdb62(0x1a2)+'btn\x22\x0a\x0ada'+_0x2cdb62(0x19a)+'=\x22')+_0x1aad65['id']+(_0x2cdb62(0x278)+_0x2cdb62(0x2b6)+'\x0a</butto'+_0x2cdb62(0x2b7)+_0x2cdb62(0x25c)+_0x2cdb62(0x1ea));})[_0x320bd3(0x2b8)]('');}catch(_0x26fb3f){console[_0x320bd3(0x236)](_0x26fb3f),els[_0x320bd3(0x1b0)][_0x320bd3(0x15d)+'L']=_0x320bd3(0x29c)+'lass=\x22ca'+_0x320bd3(0x2b2)+_0x320bd3(0x1cc)+_0x320bd3(0x283)+_0x320bd3(0x2cb)+'led\x20to\x20r'+_0x320bd3(0x133)+_0x320bd3(0x1a8)+_0x320bd3(0x251)+_0x320bd3(0x1ea);}}async function captureLiveLocation(){const _0x112567=_0xcdbb84;try{if(!navigator['geolocat'+'ion'])return void showToast('Location'+_0x112567(0x1e0)+'ported');lockButton(els[_0x112567(0x2ba)+_0x112567(0x14e)],_0x112567(0x263)+_0x112567(0x141)),navigator[_0x112567(0x184)+_0x112567(0x19f)][_0x112567(0x2ed)+_0x112567(0x2bc)+'on'](_0x41ffbe=>{const _0x281920=_0x112567,_0x212dc6=_0x41ffbe[_0x281920(0x253)]['latitude'],_0xa32787=_0x41ffbe[_0x281920(0x253)]['longitud'+'e'],_0x371492=_0x281920(0x2db)+_0x281920(0x19d)+_0x281920(0x165)+_0x281920(0x20a)+_0x212dc6+','+_0xa32787,_0x1888b2={};_0x1888b2[_0x281920(0x13f)]=_0x212dc6,_0x1888b2[_0x281920(0x2df)]=_0xa32787,_0x1888b2['mapUrl']=_0x371492,(state[_0x281920(0x2ba)+_0x281920(0x1e3)]=_0x1888b2,els[_0x281920(0x2c7)+_0x281920(0x1f6)][_0x281920(0x1da)]='Live\x20loc'+_0x281920(0x2dc)+'lected',unlockButton(els[_0x281920(0x2ba)+_0x281920(0x14e)],_0x281920(0x142)+_0x281920(0x2e6)+_0x281920(0x13d)),showToast(_0x281920(0x29a)+_0x281920(0x2d2)+_0x281920(0x1f0)));},_0x2c14ef=>{const _0x5e2c6f=_0x112567;console[_0x5e2c6f(0x236)](_0x2c14ef),unlockButton(els[_0x5e2c6f(0x2ba)+_0x5e2c6f(0x14e)],_0x5e2c6f(0x142)+_0x5e2c6f(0x2e6)+_0x5e2c6f(0x13d)),showToast(_0x5e2c6f(0x284)+_0x5e2c6f(0x2a3)+'ssion\x20de'+'nied');},{'enableHighAccuracy':!0x0,'timeout':0x7530,'maximumAge':0x0});}catch(_0x27981c){console[_0x112567(0x236)](_0x27981c),unlockButton(els[_0x112567(0x2ba)+_0x112567(0x14e)],_0x112567(0x142)+_0x112567(0x2e6)+_0x112567(0x13d)),showToast(_0x112567(0x1c4)+'\x20to\x20get\x20'+_0x112567(0x18e));}}function openAddModal(){const _0x53926c=_0xcdbb84;els[_0x53926c(0x2d9)][_0x53926c(0x12d)+'t'][_0x53926c(0x13a)]('hidden'),document[_0x53926c(0x2da)][_0x53926c(0x12d)+'t'][_0x53926c(0x272)]('modal-op'+'en');}function closeAddModal(){const _0xd2e0b6=_0xcdbb84;els[_0xd2e0b6(0x2d9)]['classLis'+'t']['add'](_0xd2e0b6(0x1b2)),document['body'][_0xd2e0b6(0x12d)+'t']['remove'](_0xd2e0b6(0x295)+'en');}async function handleAddItem(){const _0x499824=_0xcdbb84;if(els[_0x499824(0x155)+'em'][_0x499824(0x213)])return;const _0x4e51d7={'village':getVillage(),'n':cleanString(els['name'][_0x499824(0x1da)],0x50),'k':_0x499824(0x2aa)===state[_0x499824(0x2f6)+_0x499824(0x28b)+'y']?'f':_0x499824(0x2a8)===state[_0x499824(0x2f6)+'dCategor'+'y']?'j':_0x499824(0x2a9)===state[_0x499824(0x2f6)+_0x499824(0x28b)+'y']?'fr':_0x499824(0x242)===state[_0x499824(0x2f6)+_0x499824(0x28b)+'y']?'s':_0x499824(0x255)===state[_0x499824(0x2f6)+_0x499824(0x28b)+'y']?'g':'gd','p':Number(els[_0x499824(0x2d6)]['value']),'u':cleanString(els[_0x499824(0x17b)][_0x499824(0x1da)],0x14),'q':Number(els[_0x499824(0x256)][_0x499824(0x1da)]),'d':Number(els[_0x499824(0x15f)][_0x499824(0x1da)]),'s':cleanString(els[_0x499824(0x2f1)][_0x499824(0x1da)],0x3c),'w':cleanString(els[_0x499824(0x2fa)][_0x499824(0x1da)],0xf),'y':cleanString(els[_0x499824(0x18d)]['value'],0xc8)};if(_0x4e51d7['n'][_0x499824(0x20e)]<0x2)showToast(_0x499824(0x25e)+_0x499824(0x29e)+'e');else{if(_0x4e51d7['s'][_0x499824(0x20e)]<0x2)showToast(_0x499824(0x25e)+'Shop\x20Nam'+'e');else{if(_0x4e51d7['w'][_0x499824(0x20e)]<0xa)showToast(_0x499824(0x25e)+_0x499824(0x231));else{if(getDailyCount(_0x4e51d7['w'])>=0x14)showToast('Today\x27s\x20'+_0x499824(0x2ef)+_0x499824(0x2f7)+_0x499824(0x14a));else{if(_0x4e51d7['p']<0x1)showToast(_0x499824(0x25e)+_0x499824(0x2d4));else{if(_0x4e51d7['q']<0x1)showToast('Invalid\x20'+_0x499824(0x197));else{if(_0x4e51d7['d']<0x1||_0x4e51d7['d']>0x5a0)showToast(_0x499824(0x25e)+_0x499824(0x22a)+_0x499824(0x223));else{if(_0x4e51d7['u'][_0x499824(0x20e)]<0x1)showToast('Invalid\x20'+_0x499824(0x1c0));else{if(/^https:\/\/(www\.)?youtube\.com\/shorts\/[A-Za-z0-9_-]{5,}(\?.*)?$/['test'](_0x4e51d7['y'])){lockButton(els[_0x499824(0x155)+'em'],_0x499824(0x233)+_0x499824(0x282)+_0x499824(0x136));try{const _0x2970a3={};_0x2970a3[_0x499824(0x178)+_0x499824(0x18f)]=_0x499824(0x1ce)+_0x499824(0x232);const _0x11aeec=await fetch(API_CREATE_PAYMENT,{'method':_0x499824(0x26e),'headers':_0x2970a3,'body':JSON[_0x499824(0x2a0)+'y'](_0x4e51d7)}),_0x54367b=await _0x11aeec['json']();if(!_0x11aeec['ok'])return unlockButton(els[_0x499824(0x155)+'em'],'Add\x20Item'),void showToast(_0x54367b['error']||_0x499824(0x137)+_0x499824(0x1e9));unlockButton(els[_0x499824(0x155)+'em'],_0x499824(0x27f)+_0x499824(0x2f5)),closeAddModal(),document['activeEl'+'ement']?.[_0x499824(0x1fe)](),document[_0x499824(0x2da)][_0x499824(0x12d)+'t'][_0x499824(0x13a)](_0x499824(0x295)+'en'),document['body'][_0x499824(0x1fa)]['overflow']='',await new Promise(_0x54cfd2=>setTimeout(_0x54cfd2,0x190));const _0x526ddf={};_0x526ddf[_0x499824(0x139)]=_0x4e51d7['s'],_0x526ddf[_0x499824(0x2e2)]=_0x4e51d7['w'];const _0x32c490=new Razorpay({'key':_0x54367b[_0x499824(0x135)],'amount':_0x54367b[_0x499824(0x159)],'currency':_0x499824(0x2a5),'order_id':_0x54367b['orderId'],'name':_0x499824(0x1ac)+_0x499824(0x163)+_0x499824(0x245),'description':'Publish\x20'+_0x499824(0x163)+_0x499824(0x200),'prefill':_0x526ddf,'handler':async function(_0xe4a9ae){const _0x35510a=_0x499824;lockButton(els[_0x35510a(0x155)+'em'],_0x35510a(0x1e8)+_0x35510a(0x187));try{const _0x44d72f={};_0x44d72f[_0x35510a(0x178)+_0x35510a(0x18f)]='applicat'+'ion/json';const _0x452929={..._0x4e51d7};_0x452929[_0x35510a(0x1d9)+'d']=_0xe4a9ae['razorpay'+_0x35510a(0x25d)+'_id'],_0x452929[_0x35510a(0x132)]=_0xe4a9ae['razorpay'+_0x35510a(0x18b)+'d'],_0x452929[_0x35510a(0x1bb)+'e']=_0xe4a9ae[_0x35510a(0x268)+_0x35510a(0x279)+'re'];const _0x549d0c=await fetch(API_ADD,{'method':_0x35510a(0x26e),'headers':_0x44d72f,'body':JSON[_0x35510a(0x2a0)+'y'](_0x452929)}),_0xf4720a=await _0x549d0c[_0x35510a(0x2c0)]();if(unlockButton(els[_0x35510a(0x155)+'em'],_0x35510a(0x1a9)),!_0x549d0c['ok'])return void showToast(_0xf4720a['error']||_0x35510a(0x1e9));showToast(_0x35510a(0x1db)+_0x35510a(0x160)+'0Min'),increaseDailyCount(_0x4e51d7['w']),closeAddModal(),document['body'][_0x35510a(0x12d)+'t']['remove']('modal-op'+'en'),document[_0x35510a(0x2da)][_0x35510a(0x1fa)]['overflow']='',document[_0x35510a(0x180)+_0x35510a(0x1d8)]?.[_0x35510a(0x1fe)](),clearAddForm(),await loadItems(),state[_0x35510a(0x205)+'ageEtag']=await getVillageEtag(),window[_0x35510a(0x240)](0x0,0x0);}catch(_0x53e0d4){console[_0x35510a(0x236)](_0x53e0d4),unlockButton(els[_0x35510a(0x155)+'em'],_0x35510a(0x1a9)),showToast(_0x35510a(0x12f)+'o\x20publis'+'h');}},'modal':{'ondismiss'(){const _0x4393e7=_0x499824;closeAddModal(),document[_0x4393e7(0x2da)][_0x4393e7(0x12d)+'t'][_0x4393e7(0x13a)](_0x4393e7(0x295)+'en'),document[_0x4393e7(0x2da)][_0x4393e7(0x1fa)][_0x4393e7(0x2cc)]='',unlockButton(els[_0x4393e7(0x155)+'em'],_0x4393e7(0x27f)+'\x20Publish'),showToast(_0x4393e7(0x137)+_0x4393e7(0x1c2)+'d');}}});requestAnimationFrame(()=>{requestAnimationFrame(()=>{const _0x399098=_0x2cb1;_0x32c490[_0x399098(0x24d)]();});});}catch(_0x42b915){console['error'](_0x42b915),closeAddModal(),document[_0x499824(0x2da)]['classLis'+'t']['remove'](_0x499824(0x295)+'en'),document['body'][_0x499824(0x1fa)][_0x499824(0x2cc)]='',unlockButton(els['submitIt'+'em'],_0x499824(0x27f)+'\x20Publish'),showToast(_0x499824(0x137)+_0x499824(0x1e9));}}else showToast('Only\x20You'+_0x499824(0x158)+_0x499824(0x19b)+_0x499824(0x1d3));}}}}}}}}}async function handleOrder(_0x3c1e8e){const _0xc1ce1b=_0xcdbb84,_0x377919=_0x3c1e8e[_0xc1ce1b(0x291)][_0xc1ce1b(0x228)],_0x208f32=state[_0xc1ce1b(0x254)]['find'](_0x515d8a=>_0x515d8a['id']===_0x377919);if(!_0x208f32)return void showToast(_0xc1ce1b(0x16d)+_0xc1ce1b(0x171));state[_0xc1ce1b(0x277)+_0xc1ce1b(0x2d5)]=_0x208f32;const _0x553b04=getYouTubeId(_0x208f32[_0xc1ce1b(0x18d)]);els[_0xc1ce1b(0x2cd)+'ge'][_0xc1ce1b(0x1d0)]=_0x553b04?_0xc1ce1b(0x2db)+_0xc1ce1b(0x2bf)+_0xc1ce1b(0x146)+_0xc1ce1b(0x250)+_0x553b04+(_0xc1ce1b(0x290)+'lt.jpg'):'https://'+_0xc1ce1b(0x281)+_0xc1ce1b(0x1c7)+_0xc1ce1b(0x1ba)+'od',els['orderNam'+'e'][_0xc1ce1b(0x161)+'t']=_0x208f32[_0xc1ce1b(0x139)],els[_0xc1ce1b(0x267)+'t']['innerTex'+'t']=_0x208f32['unit'],els[_0xc1ce1b(0x129)+'ce'][_0xc1ce1b(0x161)+'t']='₹'+_0x208f32[_0xc1ce1b(0x2d6)],els[_0xc1ce1b(0x151)+_0xc1ce1b(0x21a)][_0xc1ce1b(0x161)+'t']=_0x208f32[_0xc1ce1b(0x265)]+_0xc1ce1b(0x264),els['orderQty'][_0xc1ce1b(0x1da)]=0x1,els[_0xc1ce1b(0x2c7)+'Name'][_0xc1ce1b(0x1da)]='',els[_0xc1ce1b(0x2c7)+_0xc1ce1b(0x2dd)][_0xc1ce1b(0x1da)]='',els[_0xc1ce1b(0x2c7)+_0xc1ce1b(0x1f6)][_0xc1ce1b(0x1da)]='',state['liveLoca'+_0xc1ce1b(0x1e3)]=null,updateOrderTotal(),openOrderModal();}function startSlider(){const _0x1ad6dc=_0xcdbb84;if(state[_0x1ad6dc(0x1be)+_0x1ad6dc(0x2de)]||!els[_0x1ad6dc(0x276)])return;state[_0x1ad6dc(0x1be)+_0x1ad6dc(0x2de)]=!0x0;const _0x376bc7=els[_0x1ad6dc(0x276)][_0x1ad6dc(0x195)]['length'];els[_0x1ad6dc(0x13e)+'ts'][_0x1ad6dc(0x15d)+'L']=Array(_0x376bc7)['fill'](0x0)[_0x1ad6dc(0x28f)]((_0x1036ee,_0x775708)=>_0x1ad6dc(0x2ad)+_0x1ad6dc(0x2d1)+_0x1ad6dc(0x1fc)+(0x0===_0x775708?_0x1ad6dc(0x23a):'')+(_0x1ad6dc(0x27e)+'\x0a\x20\x20\x20\x20'))['join'](''),setInterval(()=>{const _0x154db8=_0x1ad6dc;state[_0x154db8(0x166)+_0x154db8(0x191)]=(state[_0x154db8(0x166)+'dex']+0x1)%_0x376bc7,els[_0x154db8(0x276)][_0x154db8(0x1fa)][_0x154db8(0x1eb)+'m']=_0x154db8(0x14f)+_0x154db8(0x1df)+0x64*state[_0x154db8(0x166)+_0x154db8(0x191)]+'%)',document[_0x154db8(0x2b0)+_0x154db8(0x1cd)](_0x154db8(0x24e)+_0x154db8(0x1d7))[_0x154db8(0x147)]((_0x3d09c4,_0x447c4f)=>{const _0x42e57b=_0x154db8;_0x3d09c4[_0x42e57b(0x12d)+'t'][_0x42e57b(0x28e)](_0x42e57b(0x23a),_0x447c4f===state[_0x42e57b(0x166)+_0x42e57b(0x191)]);});},0xfa0);}function startAutoRefresh(){const _0x5a80dd=_0xcdbb84;clearInterval(state[_0x5a80dd(0x154)+_0x5a80dd(0x1e1)]),state['autoRefr'+_0x5a80dd(0x1e1)]=setInterval(async()=>{const _0x2b9c83=_0x5a80dd;document['body'][_0x2b9c83(0x12d)+'t']['contains'](_0x2b9c83(0x295)+'en')||await loadItems();},0x493e0);}function setupPullRefresh(){const _0x217595=_0xcdbb84;let _0x18504=0x0;const _0x5940c7={};_0x5940c7[_0x217595(0x17e)]=!0x0,(window[_0x217595(0x20d)+_0x217595(0x1c6)]('touchsta'+'rt',_0x2f73bd=>{const _0x5dc2b0=_0x217595;_0x18504=_0x2f73bd[_0x5dc2b0(0x2f2)][0x0][_0x5dc2b0(0x144)];},_0x5940c7),window[_0x217595(0x20d)+_0x217595(0x1c6)](_0x217595(0x26a),async _0x57db52=>{const _0x47d9aa=_0x217595,_0x4322f8=_0x57db52['changedT'+_0x47d9aa(0x1a7)][0x0]['clientY'];0x0===window[_0x47d9aa(0x26c)]&&_0x4322f8-_0x18504>0x78&&(haptic(),await refreshItems());},{'passive':!0x0}));}function setupOfflineDetection(){const _0x3af917=_0xcdbb84,_0xa764e2=()=>{const _0x1a630f=_0x2cb1;navigator[_0x1a630f(0x225)]?els[_0x1a630f(0x211)+'ar'][_0x1a630f(0x12d)+'t'][_0x1a630f(0x272)](_0x1a630f(0x1b2)):els['offlineB'+'ar'][_0x1a630f(0x12d)+'t'][_0x1a630f(0x13a)](_0x1a630f(0x1b2));};window[_0x3af917(0x20d)+_0x3af917(0x1c6)](_0x3af917(0x15a),_0xa764e2),window[_0x3af917(0x20d)+'Listener'](_0x3af917(0x2f8),_0xa764e2),_0xa764e2();}function clearAddForm(){const _0x24e107=_0xcdbb84;[els[_0x24e107(0x139)],els[_0x24e107(0x2d6)],els[_0x24e107(0x17b)],els['qty'],els['shop'],els['whatsapp'],els[_0x24e107(0x18d)]][_0x24e107(0x147)](_0x3464ba=>{const _0x3f665e=_0x24e107;_0x3464ba[_0x3f665e(0x1da)]='';});}function lockButton(_0x559b40,_0x209187){const _0x4a7a8d=_0xcdbb84;_0x559b40['disabled']=!0x0,_0x559b40[_0x4a7a8d(0x291)][_0x4a7a8d(0x214)]=_0x559b40[_0x4a7a8d(0x161)+'t'],_0x559b40[_0x4a7a8d(0x161)+'t']=_0x209187;}function unlockButton(_0x15c842,_0x2735b3){const _0x31dadd=_0xcdbb84;_0x15c842[_0x31dadd(0x213)]=!0x1,_0x15c842[_0x31dadd(0x161)+'t']=_0x2735b3||_0x15c842[_0x31dadd(0x291)]['old'];}function showToast(_0x2ad066){const _0x3ef1b5=_0xcdbb84;els[_0x3ef1b5(0x241)][_0x3ef1b5(0x161)+'t']=_0x2ad066,els[_0x3ef1b5(0x241)][_0x3ef1b5(0x12d)+'t'][_0x3ef1b5(0x272)](_0x3ef1b5(0x23b)),clearTimeout(window['__toastT'+_0x3ef1b5(0x2be)]),window[_0x3ef1b5(0x1ca)+_0x3ef1b5(0x2be)]=setTimeout(()=>{const _0x2edb05=_0x3ef1b5;els[_0x2edb05(0x241)]['classLis'+'t']['remove']('show');},0x898);}function haptic(){const _0x2f8dce=_0xcdbb84;navigator[_0x2f8dce(0x2bd)]&&navigator[_0x2f8dce(0x2bd)](0xf);}function cleanString(_0x3225fa,_0x8513ca=0x64){const _0x3af762=_0xcdbb84;return null==_0x3225fa?'':String(_0x3225fa)[_0x3af762(0x14d)](/<[^>]*>/g,'')[_0x3af762(0x14d)](/[\x00-\x1F\x7F]/g,'')[_0x3af762(0x14d)](/\s+/g,'\x20')[_0x3af762(0x152)]()[_0x3af762(0x2c5)](0x0,_0x8513ca);}function escapeHtml(_0x3f5633){const _0x4dffc7=_0xcdbb84;return String(_0x3f5633??'')[_0x4dffc7(0x14d)](/&/g,_0x4dffc7(0x15b))['replace'](/</g,_0x4dffc7(0x1bd))[_0x4dffc7(0x14d)](/>/g,_0x4dffc7(0x143))[_0x4dffc7(0x14d)](/"/g,_0x4dffc7(0x270))['replace'](/'/g,_0x4dffc7(0x2ec));}function getYouTubeId(_0x2808a5){const _0x51ca64=_0xcdbb84;try{if(!_0x2808a5)return'';if(_0x2808a5[_0x51ca64(0x210)](_0x51ca64(0x1c5)))return _0x2808a5[_0x51ca64(0x1f9)](_0x51ca64(0x1c5))[0x1]['split']('?')[0x0]['trim']();const _0x4ec592=new URL(_0x2808a5);return _0x4ec592[_0x51ca64(0x1ed)][_0x51ca64(0x210)]('youtu.be')?_0x4ec592['pathname']['replace']('/','')['trim']():(_0x4ec592['searchPa'+_0x51ca64(0x130)][_0x51ca64(0x1b5)]('v')||'')[_0x51ca64(0x152)]();}catch{return'';}}function formatItemTime(_0x10bfc6){const _0x56ef9a=_0xcdbb84;try{const _0x5be508={};return _0x5be508[_0x56ef9a(0x199)]='numeric',_0x5be508[_0x56ef9a(0x22d)]=!0x0,_0x10bfc6?new Date(_0x10bfc6)['toLocale'+'String'](_0x56ef9a(0x1cb),_0x5be508)[_0x56ef9a(0x14d)](/\s/g,''):'';}catch{return'';}}function openOrderModal(){const _0x865c2c=_0xcdbb84;els[_0x865c2c(0x2e8)+'al']['classLis'+'t'][_0x865c2c(0x13a)]('hidden'),document['body'][_0x865c2c(0x12d)+'t']['add']('modal-op'+'en');}function closeOrderModal(){const _0x282999=_0xcdbb84;els[_0x282999(0x2e8)+'al'][_0x282999(0x12d)+'t'][_0x282999(0x272)](_0x282999(0x1b2)),document['body'][_0x282999(0x12d)+'t'][_0x282999(0x13a)](_0x282999(0x295)+'en');}function _0x575b(){const _0xc8d0e1=['yYikcNnYyZ0','zgLNAs5PBG','C3bSAxq','C3r5Bgu','y2XVC2vZDa','CZ0I','BgLKihbOB24','yMX1CG','C2GGAxrLBxm','ywnLieL0zw0','iIiSiMnVDw4','DgvNB3j5','y2XPy2S','zMLSBa','BgfZDfzPBgW','lxrVCdOXmha','zci+cGOGica','CMTLCNmUzgu','cGPjDgvToGO','p3e9','Dxm6mtHWEdS','DgLVBJ0NAg8','ywrKrxzLBNq','BgvUz3rO','DxbOEwqUD28','Aw5JBhvKzxm','B2zMBgLUzui','zw4Tq0e','zgLZywjSzwq','B2XK','A2f0yq','mtHJC1HnCuW','CJOJotrHm2i','yxnL','icaGpgrPDGO','AxzLCNK','y2fUy2vSsxq','y2fUy2vSt3i','psjMB29Klxq','B3nLxq','B3nLlxzPzgu','Bgu9iMnVBg8','icaGAgvPz2G','Adm+cIaGica','ifrPBwu','icaGicikica','B25mAw5L','Bs4kcLzPBgW','DgfYz2v0','B3jKzxi','cGPrDwfUDgK','rgvSAxzLCNK','CZOk','igzYzxnOigK','Ag91CJeY','nLvuze1nEq','psjMB29Klxy','rw50zxiGywq','v2HHDhnbCha','Aw9Ul2PZB24','q3jLyxrPBMC','cGPuB3rHBdO','ywrKq2f0zwC','zxjYB3i','iejLihrOzsa','z29Vzhm','AxrLBs1Jyxi','ywn0AxzL','C2HVDW','icaGicaGpgq','mJeYmJDTvg1jCNG','EYjKyxrLiJO','B29KlxvUAxq','C2nYB2XSvg8','Dg9HC3q','C3DLzxrZ','CgXHEt0X','DYi+cGOGica','ywnL','CMvMzxjYzxi','l2nYzwf0zs0','igHLAwDODdO','y2XVC2vnB2q','BYbVCMrLCIa','B3jKzxjuB3q','cGO8zgL2cMm','B3bLBG','i3nSAwrLCKq','ywDLlxDYyxa','DMKV','mZ4kcJWVzgK','DwnRzxqUz2K','y29VCMrZ','ywXSsxrLBxm','z3jVy2vYEq','Cxr5','mJCZnty1mg5wq29YCa','cIaGicaGica','AgvHzgvYCW','yxnZpsjMB28','yMfJA0j0BG','DJ4kcJWVzgK','x3bHEw1LBNq','sw52ywXPzca','yxbPpte','mJi0u3zTzKXr','Ag93v29YA3m','lMfKzc1Jyxq','rgv0zwn0Aw4','ig1PBG','zgvSAxzLCNK','y2XVC2u','B3jKzxjvBMK','CMf6B3jWyxK','AxykicaGica','Dg91y2HLBMq','iJ4kcJXPBwC','C2nYB2XSwq','psjMB29Klwi','ue9tva','Bg9HzgLUz0K','jNf1B3q7','cGPqAg9UztO','ywrK','BwfYA2v0x2W','z2v0rwXLBwu','DgvTCYbHDMe','C2XPzgvZ','ywn0AxzLt3i','iGOkpGOkt3i','x3nPz25HDhu','z2XVyMfStg8','cGPqCMLJztO','B2qTDgLTzsi','mtjWEdSkica','iJ48l2rPDJ4','ugf5iokcUteGjG','BM8TC3rVCMu','CgLJC3vTlNa','ifbHEw1LBNq','DYi+cGO8Adm','4P2mieXVy2f0Aq','y2uUChjVCgu','cGPtAg9WoGO','Dg9mB2nHBgu','AxnbCNjHEq','BgfZCZ0IzM8','l3zPBgXHz2u','zenHDgvNB3i','zw1IzwqV','z2v0sxrLBq','Dg9Nz2XL','BwfW','l2HXzgvMyxu','zgf0yxnLDa','CgfYC2u','icaGica8l2q','sgvSBg8ScGO','Bw9KywWTB3a','DgvTCW','BhmIpGOk4Ok5','lwLUBgLUzsi','y29UDgfPBNm','4PYfieXPDMuGBa','y2f0zwDVCMK','cGO8zgL2igm','zxrHzW','sxrLBsboyw0','oWOGicaGica','C3rYAw5NAwy','ywrLCG','AdmGy2XHC3m','B24GCgvYBwK','icaGignSyxm','su5s','Dg9UiGOGica','cGO8l2GZpGO','ANvPy2vZ','zNj1AxrZ','zM9Vza','DhLSzt0IcIa','y291BNq','cIaGicaGidW','cGO8C3bHBIa','zxrVBIikica','CxvLCNLtzwW','icaGicbIB3i','CMqGAxrLBs0','C3r5Bgu9iGO','D2eUBwuVote','iGOk','zgvYie5VDWO','BJ4kcJWVzgK','AM9PBG','mZK1nZf0uu9pte4','BgL2zuXVy2e','zMLYC3qGDg8','BNrqB3nPDgK','DMLICMf0zq','Aw1LCG','Aw1NlNLVDxq','ANnVBG','DMLSBgfNzwi','icaGicbTyxi','ChvSBeLUzgK','zMLSDgvYzwq','C2XPy2u','y2f0B3i','y3vZDg9Tzxi','ywn0AxzLq2e','Dg90ywW','Dg9mB3DLCKm','pGOk4P2miezHAq','B3zLCMzSB3C','B3jKzxjjBwe','w2rHDgeTy2W','uMvMCMvZAa','rw50zxiGEw8','zgL2ignSyxm','B2nHDgLVBIa','y2fYzcikAwq','uhjPy2u','zgvYsxrLBq','ChjPy2u','BgLUAW','cGPSB2fKAw4','ywrKtw9KywW','yM9KEq','Ahr0Chm6lY8','yxrPB24GC2u','ugHVBMu','yxj0zwq','Bg5N','Axy+cIaGica','BhqUANbN','y29UDgfJDa','icaGigHLAwC','lMPZB24','icaGicaGihm','CNjLBNqGtg8','odyWndaXmfPfAw9jwq','B3jKzxjnB2q','BIikicaGica','D3D3lNLVDxq','DgHPCYbPDgu','jImZotS','z2v0q3vYCMu','nde1mZC2oezbuufHrq','mJaGAxrLBsa','zgvYxq','C2HVCa','Dg91y2HLCW','icaGicaGica','B3jKzxjrDhK','ifb1yMXPC2G','ywn0AxzLqwq','BgLTAxqGCMu','B2zMBgLUzq','ndy2mZu3nxrWugDQua','D2HHDhnHCha','Et0XjNbSyxK','y29UzMLYBu8','B3jKzxjoyw0','B3jPzxm','B3jKzxjqCMK','t3bLBMLUzYa','y2XVC2vpCMq','cGPdDxn0B20','y2XHC3nmAxm','cGOGicaGica','rMfPBgvKihq','CMfTCW','yMfJAW','B3jKzxjjza','zw5KzxiGAxq','BNrmB2fKzwq','A2v5','lI4U','ugf5BwvUDca','BNrcEuLK','BMfTzq','CMvTB3zL','re9nq29UDgu','rNjHBwu','y2f0Aw9U','C2XPzgvYrg8','Bgf0','Ahq6mtzWEdS','zY4UlG','8j+tJsbvC2uGq3u','jMD0oW','y2XPzw50wq','sxrLBxm','DwjLlMnVBs8','zM9YrwfJAa','idWVAdm+cGO','zw89iG','ywnOzwq','BMC9iMfZEw4','DhDPBgLNAhq','CMvWBgfJzq','DgLVBKj0BG','DhjHBNnSyxq','y2XHC3m9iMy','B3jKzxjezwW','DhjPBq','cGO8l2rPDJ4','yxv0B1jLzNi','C3vIBwL0sxq','icbTyxjNAw4','zw5KB3iIpGO','vhvIzsbtAg8','yw1VDw50','B25SAw5L','jMfTCdS','zxi6cG','Aw5Uzxjive0','icaGicaGidW','DgLTzq','AxzLigLUidm','Aw5UzxjuzxG','iMzVB2qTBwe','twfYA2v0CgW','w2rHDgeTDMK','z2XLlMnVBs8','C2XPzgvYsw4','icaGidWVCd4','BYbSB2fKigK','lMnHDa','tw9KywW','zMXVyxrPBMC','icaGica8zgK','sxrLBsbUB3q','iGOkpGOkpc8','iGO+cGO8zgK','rxnJyxbL','igzVDw5K','x2jSyw5R','icaGica+pc8','BwuIpGOk8j+vKIa','zZ0IBgf6Esi','x192AwrLB1q','odSIpGOGica','q29UDgvUDc0','CMvMCMvZAgK','B2r5iJ4kcJW','Dw5PDa','ywrKqNrU','C2v0sxrLBq','CgfZC2L2zq','BgfZCZ0Iy2e','ywn0AxzLrwW','DxiGBMfTzq','C3rHDhvZ','C3m9iNnRzwW','z2vVBg9Jyxq','sevbra','Aw4Tzgv0ywK','BMCUlI4','DMLKzw9nB2q','zhjLC3mGB3i','CZ0Iy2fYzca','x29YzgvYx2K','zgvVxq','DMLKzw8','Bg9JyxrPB24','vhLWzq','zgfSxq','zgv4','C29YDa','Aw1PDf8','DGOGicaGica','y2HPBgrYzw4','ig1PBGOkpc8','uxvHBNrPDhK','BM90igzVDw4','Ag91CG','DgeTB3jKzxi','CNrZigfSBg8','ywDLrxrHzW','BwfWCY5NB28','ica8CcbZDhK','Aw9U','AhjLzG','DJ4kcJXKAxy','Bs1VCMrLCI0','DgLTzvPVBMu','Awr0AdO2mcu','kqOkpc9ZCge','DIbJBgfZCZ0','B3vJAgvZ','zw1ZcGO8l2G','qwrKieL0zw0','qxnPys9lB2W','cVcFJ6OG','vMLSBgfNzsa','Bwf4','zxjnB2rHBa','l2fKzc1PDgu','AxrLBxm','CMrLCKj0BG','AgLKzgvU','lMH0BwW','mZG5nZyWm29WBKLzDG','z2v0','zsbSB2nHDgK','pGOkka','B246cG','C2LUBgLUzt0','mc81mda/zM8','C2LNBMf0Dxi','cGPmB2nHDgK','jMX0oW','C2XPzgvYu3q','icaGicbJBge','vw5PDa','Aw5WDxq','q2fUy2vSBgu','y2f0','4P2miezHAwXLza','l3nOB3j0CY8','tgLZDgvUzxi','Ag90B3mVnta','vvjFvKLeru8','cGPbzgrYzxm','x190B2fZDfq','zw4Tsu4','y2fYzcbZAg8','zwn0B3jbBgW','yxbWBgLJyxq','zgL2pGOkpgq','C3jJ','ihvZzsbSAxy','mszYzwW9mcy','D2vK','pGOkicaGica','cGPKzwnVzgK','AxrSzsi+cGO','B3rZigrPDG','zw1LBNq','Cgf5BwvUDeK','DMfSDwu','4PYfqwrKzwqUta','z2LUlxrVCdO','cGO8yNv0Dg8','zw1IzwqVwu8','zvGOlq','ig5VDcbZDxa','zxnOvgLTzxi','BwfWvxjS','DgLVBG','C2vHCMnO','zMLSDgvY','zgf0ys12Awq','ywrKy2f0','uhvIBgLZAgK','rMfPBgvK','DJ4kcG','DhjHBNnMB3i','AwXHyMXLig4','Ag9ZDg5HBwu','icbJBgfZCZ0','iMzVB2qTDgK','y2fWDhvYzwq','rgf0zvn0CMK','ysi+cGO8zgK','BgL2zvrLEhq','zgf0zq','y2fJAgu','qwrKCMvZCW'];_0x575b=function(){return _0xc8d0e1;};return _0x575b();}function updateOrderTotal(){const _0x56f047=_0xcdbb84,_0x418f80=state[_0x56f047(0x277)+_0x56f047(0x2d5)];if(!_0x418f80)return;const _0xe7a2bb=Math['max'](0x1,Number(els[_0x56f047(0x2f4)]['value']||0x1)),_0x14ee94=Math[_0x56f047(0x1ad)](0x1,_0xe7a2bb*Number(_0x418f80[_0x56f047(0x2d6)]));els[_0x56f047(0x24b)+'al'][_0x56f047(0x161)+'t']='₹'+_0x14ee94;}function processOrder(){const _0x4990ba=_0xcdbb84,_0x34414d=state['activeOr'+_0x4990ba(0x2d5)];if(!_0x34414d)return void showToast(_0x4990ba(0x16d)+_0x4990ba(0x171));const _0x20b616=cleanString(els['customer'+'Name']['value'],0x3c),_0x3f6a35=cleanString(els[_0x4990ba(0x2c7)+_0x4990ba(0x2dd)][_0x4990ba(0x1da)],0xf),_0x37d9b4=cleanString(els[_0x4990ba(0x2c7)+_0x4990ba(0x1f6)][_0x4990ba(0x1da)],0x12c),_0x234eec=Math['max'](0x1,Number(els['orderQty'][_0x4990ba(0x1da)]||0x1));if(_0x20b616[_0x4990ba(0x20e)]<0x2)return void showToast(_0x4990ba(0x2d0)+_0x4990ba(0x181));if(!/^\d{10}$/['test'](_0x3f6a35))return void showToast('Enter\x20va'+_0x4990ba(0x1fd)+'e\x20number');if(_0x37d9b4['length']<0x5&&!state[_0x4990ba(0x2ba)+_0x4990ba(0x1e3)])return void showToast(_0x4990ba(0x230)+_0x4990ba(0x189)+_0x4990ba(0x1d1)+_0x4990ba(0x1b6)+'on');const _0x4e8830=getVillage();let _0x2975b7=_0x37d9b4;state[_0x4990ba(0x2ba)+_0x4990ba(0x1e3)]&&(_0x2975b7+=_0x4990ba(0x1bc)+_0x4990ba(0x1b8)+state[_0x4990ba(0x2ba)+'tion'][_0x4990ba(0x1e2)]);const _0x11c36f=_0x4990ba(0x294)+'I\x20want\x20t'+_0x4990ba(0x24a)+_0x4990ba(0x2eb)+_0x4990ba(0x226)+'age:\x0a'+_0x4e8830+_0x4990ba(0x209)+_0x34414d[_0x4990ba(0x139)]+(_0x4990ba(0x27b)+'\x0a₹')+_0x34414d['price']+'/'+_0x34414d[_0x4990ba(0x17b)]+(_0x4990ba(0x229)+'ty:\x0a')+_0x234eec+(_0x4990ba(0x234)+'\x0a₹')+_0x234eec*_0x34414d['price']+_0x4990ba(0x286)+_0x34414d[_0x4990ba(0x2f1)]+(_0x4990ba(0x12c)+_0x4990ba(0x15c))+_0x20b616+(_0x4990ba(0x271)+'\x0a')+_0x3f6a35+(_0x4990ba(0x1c9)+_0x4990ba(0x22b))+_0x2975b7+'\x0a\x0aPage:\x0a'+location[_0x4990ba(0x1a0)];window[_0x4990ba(0x24d)](_0x4990ba(0x2db)+_0x4990ba(0x2b4)+_0x34414d[_0x4990ba(0x2fa)]+'?text='+encodeURIComponent(_0x11c36f),_0x4990ba(0x172)),closeOrderModal(),showToast(_0x4990ba(0x12a)+_0x4990ba(0x231)+'...');}function openModal(_0xec373c){const _0x4876d6=_0xcdbb84,_0x3d406f=document[_0x4876d6(0x274)+_0x4876d6(0x138)](_0xec373c);_0x3d406f&&(_0x3d406f[_0x4876d6(0x12d)+'t'][_0x4876d6(0x13a)](_0x4876d6(0x1b2)),document[_0x4876d6(0x2da)][_0x4876d6(0x12d)+'t']['add'](_0x4876d6(0x295)+'en'));}function closeModal(_0x1a2ed8){const _0x3da111=_0xcdbb84,_0x3be0e4=document[_0x3da111(0x274)+'ntById'](_0x1a2ed8);_0x3be0e4&&(_0x3be0e4['classLis'+'t'][_0x3da111(0x272)]('hidden'),document[_0x3da111(0x2da)]['classLis'+'t']['remove'](_0x3da111(0x295)+'en'));}function closeVideoModal(){const _0x24d186=_0xcdbb84,_0x27a886=document[_0x24d186(0x274)+_0x24d186(0x138)](_0x24d186(0x188)+'al'),_0x14ff1c=document[_0x24d186(0x274)+_0x24d186(0x138)]('videoFra'+'me');_0x27a886&&_0x27a886['classLis'+'t'][_0x24d186(0x272)](_0x24d186(0x1b2)),document[_0x24d186(0x2da)][_0x24d186(0x12d)+'t']['remove']('modal-op'+'en'),_0x14ff1c&&(_0x14ff1c[_0x24d186(0x1d0)]=''),clearTimeout(window[_0x24d186(0x176)+'imer']);}document[_0xcdbb84(0x20d)+_0xcdbb84(0x1c6)](_0xcdbb84(0x13b)+_0xcdbb84(0x134),init),document[_0xcdbb84(0x20d)+_0xcdbb84(0x1c6)]('click',_0x57f4ef=>{const _0xe54487=_0xcdbb84,_0x344f96=_0x57f4ef[_0xe54487(0x227)][_0xe54487(0x1fb)]('[data-mo'+_0xe54487(0x190));if(_0x344f96)return void openModal(_0x344f96[_0xe54487(0x291)]['modal']);const _0x35bd06=_0x57f4ef[_0xe54487(0x227)][_0xe54487(0x1fb)]('[data-li'+'nk]');if(_0x35bd06)return void window['open'](_0x35bd06[_0xe54487(0x291)][_0xe54487(0x2d7)],_0xe54487(0x172));if(_0x57f4ef['target']['closest']('[data-ac'+_0xe54487(0x20c)+'w\x27]')){openModal(_0xe54487(0x261)+_0xe54487(0x16a));const _0x348505=document['getEleme'+_0xe54487(0x138)](_0xe54487(0x261)+_0xe54487(0x13c));return void(_0x348505&&!_0x348505[_0xe54487(0x1d0)]&&(_0x348505[_0xe54487(0x1d0)]=_0xe54487(0x2db)+_0xe54487(0x2ea)+_0xe54487(0x146)+_0xe54487(0x1de)+_0xe54487(0x1c8)+'_ID?auto'+_0xe54487(0x243)));}const _0x7103a7=_0x57f4ef[_0xe54487(0x227)]['closest'](_0xe54487(0x2ce)+_0xe54487(0x21e));if(_0x7103a7){const _0x22e587=_0x7103a7['dataset'][_0xe54487(0x266)];if(_0xe54487(0x261)+_0xe54487(0x16a)===_0x22e587){const _0x2f15de=document['getEleme'+_0xe54487(0x138)](_0xe54487(0x261)+'Frame');_0x2f15de&&(_0x2f15de['src']='');}return void closeModal(_0x22e587);}const _0x3546d5=_0x57f4ef[_0xe54487(0x227)][_0xe54487(0x1fb)]('.modal');if(_0x3546d5&&_0x57f4ef[_0xe54487(0x227)]===_0x3546d5){if(_0xe54487(0x261)+'Modal'===_0x3546d5['id']){const _0xf4cfd8=document[_0xe54487(0x274)+'ntById'](_0xe54487(0x261)+'Frame');_0xf4cfd8&&(_0xf4cfd8[_0xe54487(0x1d0)]='');}_0x3546d5['classLis'+'t']['add'](_0xe54487(0x1b2)),document['body'][_0xe54487(0x12d)+'t']['remove']('modal-op'+'en');}}),document[_0xcdbb84(0x20d)+_0xcdbb84(0x1c6)](_0xcdbb84(0x203),_0x276006=>{const _0x418cb8=_0xcdbb84;if(_0x276006['target']['closest'](_0x418cb8(0x2ce)+_0x418cb8(0x21f)+'o]'))return void closeVideoModal();const _0x5334d0=document[_0x418cb8(0x274)+_0x418cb8(0x138)](_0x418cb8(0x188)+'al');_0x5334d0&&_0x276006['target']===_0x5334d0&&closeVideoModal();});
+/* =========================================================
+   VILLAGE FOOD MARKETPLACE
+   FINAL PRODUCTION APP.JS
+========================================================= */
+
+/* =========================
+   CONFIG
+========================= */
+
+const API_BASE =
+  "https://twilight-frog-c0ce.propertiesgrouphyd.workers.dev";
+
+const R2_BASE =
+  "https://villagebucket.gidigi.in";
+
+const API_CREATE_PAYMENT =
+  `${API_BASE}/create-payment`;
+
+const API_ADD =
+  `${API_BASE}/add-item`;
+
+
+/* =========================
+   DAILY LIMIT
+========================= */
+
+const DAILY_ITEM_LIMIT = 20;
+
+function getDailyCount(whatsapp){
+
+  const key =
+    `market_limit_${whatsapp}`;
+
+  const today =
+    new Date().toLocaleDateString(
+      "en-CA",
+      {
+        timeZone:"Asia/Kolkata"
+      }
+    );
+
+  let data =
+    JSON.parse(
+
+      localStorage.getItem(key)
+
+      ||
+
+      '{"date":"","count":0}'
+
+    );
+
+  if(data.date !== today){
+
+    data = {
+
+      date: today,
+
+      count: 0
+
+    };
+
+    localStorage.setItem(
+
+      key,
+
+      JSON.stringify(data)
+
+    );
+
+  }
+
+  return data.count;
+
+}
+
+function increaseDailyCount(whatsapp){
+
+  const key =
+    `market_limit_${whatsapp}`;
+
+  const today =
+    new Date().toLocaleDateString(
+      "en-CA",
+      {
+        timeZone:"Asia/Kolkata"
+      }
+    );
+
+  let data =
+    JSON.parse(
+
+      localStorage.getItem(key)
+
+      ||
+
+      '{"date":"","count":0}'
+
+    );
+
+  if(data.date !== today){
+
+    data = {
+
+      date: today,
+
+      count: 0
+
+    };
+
+  }
+
+  data.count++;
+
+  localStorage.setItem(
+
+    key,
+
+    JSON.stringify(data)
+
+  );
+
+}
+
+
+/* =========================
+   STATE
+========================= */
+
+const state = {
+
+
+
+  allItems: [],
+
+  filteredItems: [],
+
+  activeCategory: "food",
+
+  activeAddCategory: "food",
+
+
+  sliderIndex: 0,
+
+  sliderStarted: false,
+
+  refreshing: false,
+
+
+
+  loadingItems: false,
+
+  liveLocation: null,
+
+  activeOrderItem: null,
+
+  autoRefreshTimer: null,
+
+  lastVillageEtag: "",
+
+};
+
+
+
+
+
+/* =========================
+   NORMALIZE ITEM
+========================= */
+
+function normalizeItem(x){
+
+  return {
+
+    id:
+      x.i || "",
+
+    name:
+      x.n || "",
+
+    category:
+
+      x.k === "j"
+
+        ? "juices"
+
+        : x.k === "fr"
+
+          ? "fruits"
+
+          : x.k === "s"
+
+            ? "sweets"
+
+            : x.k === "g"
+
+              ? "grocery"
+
+              : x.k === "gd"
+
+                ? "goods"
+
+                : "food",
+
+    price:
+      Number(x.p || 0),
+
+    unit:
+      x.u || "",
+
+    total:
+      Number(x.q || 0),
+
+    shop:
+      x.s || "",
+
+    whatsapp:
+      x.w || "",
+
+    video:
+      x.y || "",
+
+    delivery:
+      Number(x.d || 0),
+
+    created_at:
+      Number(x.t || 0)
+
+  };
+
+}
+
+/* =========================
+   GET VILLAGE
+========================= */
+
+function getVillage(){
+
+  const parts =
+
+    location.pathname
+
+      .split("/")
+
+      .filter(Boolean);
+
+  if(
+    !parts.length
+  ){
+
+    throw new Error(
+      "Village not found"
+    );
+
+  }
+
+  return parts[0]
+    .trim()
+    .toLowerCase();
+
+}
+
+
+/* =========================
+   ELEMENTS
+========================= */
+
+const els = {
+
+  backBtn:
+    document.getElementById("backBtn"),
+
+  addBtn:
+    document.getElementById("addBtn"),
+
+
+
+  floatingRefresh:
+    document.getElementById("floatingRefresh"),
+
+  addModal:
+    document.getElementById("addModal"),
+
+  cancelItem:
+    document.getElementById("cancelItem"),
+
+  closeModalTop:
+    document.getElementById("closeModalTop"),
+
+  submitItem:
+    document.getElementById("submitItem"),
+
+
+
+  items:
+    document.getElementById("items"),
+
+  search:
+    document.getElementById("search"),
+
+  categories:
+    document.getElementById("categories"),
+
+  addCategories:
+    document.getElementById("addCategories"),
+
+  toast:
+    document.getElementById("toast"),
+
+  slides:
+    document.getElementById("slides"),
+
+  sliderDots:
+    document.getElementById("sliderDots"),
+
+  globalLoader:
+    document.getElementById("globalLoader"),
+
+  offlineBar:
+    document.getElementById("offlineBar"),
+
+  liveText:
+    document.getElementById("liveText"),
+
+  pullIndicator:
+    document.getElementById("pullIndicator"),
+
+
+
+
+
+  name:
+    document.getElementById("name"),
+
+  price:
+    document.getElementById("price"),
+
+  unit:
+    document.getElementById("unit"),
+
+  qty:
+    document.getElementById("qty"),
+
+  time:
+    document.getElementById("time"),
+
+  shop:
+    document.getElementById("shop"),
+
+  whatsapp:
+    document.getElementById("whatsapp"),
+
+  video:
+    document.getElementById("video"),
+
+  /* ===== ORDER MODAL ===== */
+
+  orderModal:
+    document.getElementById("orderModal"),
+
+  closeOrderModal:
+    document.getElementById("closeOrderModal"),
+
+  cancelOrderBtn:
+    document.getElementById("cancelOrderBtn"),
+
+  confirmOrderBtn:
+    document.getElementById("confirmOrderBtn"),
+
+  orderImage:
+    document.getElementById("orderImage"),
+
+  orderName:
+    document.getElementById("orderName"),
+
+  orderUnit:
+    document.getElementById("orderUnit"),
+
+  orderPrice:
+    document.getElementById("orderPrice"),
+
+  orderDelivery:
+    document.getElementById("orderDelivery"),
+
+  orderTotal:
+    document.getElementById("orderTotal"),
+
+  customerName:
+    document.getElementById("customerName"),
+
+  customerPhone:
+    document.getElementById("customerPhone"),
+
+  customerAddress:
+    document.getElementById("customerAddress"),
+
+  liveLocationBtn:
+    document.getElementById("liveLocationBtn"),
+
+  orderQty:
+    document.getElementById("orderQty")
+};
+
+/* =========================
+   INIT
+========================= */
+
+document.addEventListener(
+  "DOMContentLoaded",
+  init
+);
+
+async function init() {
+
+
+  /* =========================
+     CATEGORY FILTER
+  ========================= */
+
+  els.categories.addEventListener(
+    "click",
+    e => {
+
+      const btn =
+        e.target.closest(".cat");
+
+      if (!btn) return;
+
+      haptic();
+
+      document
+        .querySelectorAll(".cat")
+        .forEach(x =>
+          x.classList.remove("active")
+        );
+
+      btn.classList.add("active");
+
+      state.activeCategory =
+        btn.dataset.cat;
+
+      applyFilters();
+    }
+  );
+
+  bindUI();
+
+
+  /* =========================
+     ADD ITEM CATEGORY
+  ========================= */
+
+  els.addCategories.addEventListener(
+    "click",
+    e => {
+
+      const btn =
+        e.target.closest(".add-cat");
+
+      if (!btn) return;
+
+      haptic();
+
+      document
+        .querySelectorAll(".add-cat")
+        .forEach(x =>
+          x.classList.remove("active")
+        );
+
+      btn.classList.add("active");
+
+      state.activeAddCategory =
+        btn.dataset.addcat;
+    }
+  );
+
+ 
+
+  renderSkeletons();
+
+  setupOfflineDetection();
+
+
+  setupPullRefresh();
+
+
+
+  setupGlobalDelegation();
+
+ 
+
+  await loadItems();
+
+  state.lastVillageEtag =
+    await getVillageEtag();
+
+  startSlider();
+
+  startAutoRefresh();
+
+
+  }
+
+/* =========================
+   BIND UI
+========================= */
+
+function on(
+  el,
+  event,
+  handler
+){
+
+  if(!el) return;
+
+  el.addEventListener(
+    event,
+    handler
+  );
+}
+
+function bindUI() {
+
+  on(
+    els.backBtn,
+    "click",
+    goBack
+  );
+
+  on(
+    els.addBtn,
+    "click",
+    openAddModal
+  );
+
+  on(
+    els.submitItem,
+    "click",
+    handleAddItem
+  );
+
+  on(
+    els.cancelItem,
+    "click",
+    closeAddModal
+  );
+
+  on(
+    els.closeModalTop,
+    "click",
+    closeAddModal
+  );
+
+
+  on(
+    els.floatingRefresh,
+    "click",
+    refreshItems
+  );
+
+  on(
+    els.search,
+    "input",
+    applyFilters
+  );
+
+  on(
+    els.closeOrderModal,
+    "click",
+    closeOrderModal
+  );
+
+  on(
+    els.cancelOrderBtn,
+    "click",
+    closeOrderModal
+  );
+
+  on(
+    els.confirmOrderBtn,
+    "click",
+    processOrder
+  );
+
+  on(
+    els.orderQty,
+    "input",
+    updateOrderTotal
+  );
+
+  on(
+    els.liveLocationBtn,
+    "click",
+    captureLiveLocation
+  );
+
+  window.addEventListener(
+    "keydown",
+    e => {
+
+      if (
+        e.key === "Escape" &&
+        els.addModal &&
+        !els.addModal.classList.contains(
+          "hidden"
+        )
+      ) {
+
+        closeAddModal();
+      }
+    }
+  );
+
+  on(
+    els.addModal,
+    "click",
+    e => {
+
+      if (
+        e.target === els.addModal
+      ) {
+
+        closeAddModal();
+      }
+    }
+  );
+}
+
+
+/* =========================
+   EVENT DELEGATION
+========================= */
+
+function setupGlobalDelegation() {
+
+  document.addEventListener(
+    "click",
+    async e => {
+
+      const orderBtn =
+        e.target.closest("[data-order]");
+
+      if (orderBtn) {
+
+        haptic();
+
+        await handleOrder(orderBtn);
+
+        return;
+      }
+
+      const video =
+        e.target.closest("[data-video]");
+
+      if (video) {
+
+        haptic();
+
+        const modal =
+          document.getElementById(
+            "videoModal"
+          );
+
+        const frame =
+          document.getElementById(
+            "videoFrame"
+          );
+
+        const videoId =
+          video.dataset.video;
+
+        if(
+          !modal ||
+          !frame ||
+          !videoId
+        ) return;
+
+        frame.src =
+      `https://www.youtube.com/embed/${videoId}?autoplay=1&playsinline=1&rel=0&enablejsapi=1`;
+
+        
+      
+
+
+
+        /* AUTO CLOSE SAFETY */
+
+        clearTimeout(
+          window.__videoTimer
+        );
+
+        window.__videoTimer =
+        setTimeout(
+          closeVideoModal,
+          180000
+        );
+
+        modal.classList.remove(
+          "hidden"
+        );
+
+        document.body.classList.add(
+          "modal-open"
+        );
+
+        return;
+      }
+
+      /* ===== ADD MODAL CATEGORY ===== */
+
+ 
+
+      /* ===== TOP CATEGORY FILTER ===== */
+
+
+    }
+  );
+}
+
+/* =========================
+   MARKET STATUS
+========================= */
+function goBack(){
+
+  if(document.referrer){
+
+    history.back();
+
+    return;
+
+  }
+
+  location.href="../index.html";
+
+}
+
+/* =========================
+   REFRESH
+========================= */
+
+async function refreshItems() {
+
+  if (state.refreshing) return;
+
+  state.refreshing = true;
+
+  haptic();
+
+  renderSkeletons();
+
+  await loadItems();
+
+  state.lastVillageEtag =
+    await getVillageEtag();
+
+  state.refreshing = false;
+  }
+
+/* =========================
+   LOAD CATEGORIES
+========================= */
+
+
+async function loadItems(){
+
+  if(state.loadingItems){
+    return;
+  }
+
+  state.loadingItems = true;
+
+  try{
+
+    const village = getVillage();
+
+    const res = await fetch(
+
+      `${R2_BASE}/villages/${village}.json`,
+
+      {
+
+        cache:"no-store"
+
+      }
+
+    );
+
+    if(res.status === 404){
+
+      state.allItems = [];
+
+      applyFilters();
+
+      return;
+
+    }
+
+    if(!res.ok){
+
+      throw new Error(
+        "Failed to load items"
+      );
+
+    }
+
+    const data =
+      await res.json();
+
+    state.allItems =
+
+      Array.isArray(data)
+
+      ? data.map(normalizeItem)
+
+      : [];
+
+    applyFilters();
+
+  }catch(e){
+
+    console.error(e);
+
+    state.allItems=[];
+
+    applyFilters();
+
+  }
+
+  finally{
+
+    state.loadingItems=false;
+
+  }
+
+}
+
+
+
+async function getVillageEtag(){
+
+  try{
+
+    const village =
+      getVillage();
+
+    const res =
+      await fetch(
+
+        `${R2_BASE}/villages/${village}.json`,
+
+        {
+
+          method:"HEAD",
+
+          cache:"no-store"
+
+        }
+
+      );
+
+    return(
+
+      res.headers.get("etag")
+
+      ||
+
+      ""
+
+    );
+
+  }catch{
+
+    return "";
+
+  }
+
+}
+
+/* =========================
+   FILTER ITEMS
+========================= */
+
+function applyFilters() {
+
+  const q =
+    els.search.value
+      .trim()
+      .toLowerCase();
+
+  let items =
+    [...state.allItems];
+
+ 
+
+  /* GLOBAL SEARCH */
+
+  if (q) {
+
+    items =
+      items.filter(item =>
+
+        item.name
+          .toLowerCase()
+          .includes(q)
+      );
+
+  } else {
+
+    /* CATEGORY */
+
+    items =
+      items.filter(item =>
+
+        item.category ===
+        state.activeCategory
+      );
+  }
+
+ 
+
+    items.sort((a, b) => {
+
+      /* MORE QUANTITY FIRST */
+
+      if (
+        Number(b.total || 0) !==
+        Number(a.total || 0)
+      ) {
+
+        return (
+          Number(b.total || 0) -
+          Number(a.total || 0)
+        );
+      }
+
+      /* LOWER PRICE FIRST */
+
+      return (
+        Number(a.price || 0) -
+        Number(b.price || 0)
+      );
+    });
+
+  state.filteredItems = items;
+
+  updateLiveText();
+
+  renderItems(items);
+}
+
+/* =========================
+   LIVE TEXT
+========================= */
+
+function updateLiveText() {
+
+  const total =
+    state.allItems.length;
+
+  els.liveText.innerText =
+    `${total} fresh items available now`;
+}
+
+/* =========================
+   SKELETONS
+========================= */
+
+function renderSkeletons() {
+
+  els.items.innerHTML =
+    Array(6).fill(`
+      <div class="card item-card">
+
+        <div
+          class="skeleton"
+          style="
+            height:180px;
+            border-radius:18px;
+          "
+        ></div>
+
+        <div
+          class="skeleton"
+          style="
+            height:16px;
+            margin-top:12px;
+          "
+        ></div>
+
+        <div
+          class="skeleton"
+          style="
+            height:14px;
+            margin-top:10px;
+            width:60%;
+          "
+        ></div>
+
+      </div>
+    `).join("");
+}
+
+/* =========================
+   RENDER ITEMS
+========================= */
+
+function renderItems(items){
+
+  try{
+
+    if(!Array.isArray(items)){
+
+      els.items.innerHTML="";
+
+      return;
+
+    }
+
+    if(!items.length){
+
+      els.items.innerHTML=`
+
+        <div class="card item-card show">
+
+          <h3>
+            🍲 No fresh items today
+          </h3>
+
+          <p style="color:#94a3b8;">
+            Be the first to add one.
+          </p>
+
+        </div>
+
+      `;
+
+      return;
+
+    }
+
+    els.items.innerHTML=
+
+      items.map(item=>{
+
+        const videoId=
+          getYouTubeId(
+            item.video
+          );
+
+        return `
+
+<div
+class="card item-card"
+id="${item.id}"
+>
+
+<div class="food-image-wrap">
+
+<img
+
+loading="lazy"
+
+decoding="async"
+
+src="${
+videoId
+?`https://img.youtube.com/vi/${videoId}/hqdefault.jpg`
+:"https://picsum.photos/500/500?food"
+}"
+
+${
+videoId
+?`data-video="${videoId}"`
+:""
+}
+
+alt="${escapeHtml(item.name)}"
+
+>
+
+</div>
+
+<div class="food-body">
+
+<h3 class="food-title">
+
+${escapeHtml(item.name)}
+
+</h3>
+
+<div class="food-sub-row">
+
+<div class="food-main-details">
+
+₹${item.price}
+
+<span class="food-unit-inline">
+
+(${escapeHtml(item.unit)})
+
+</span>
+
+</div>
+
+</div>
+
+<div class="food-meta">
+
+<div class="food-time">
+
+🕒 ${formatItemTime(item.created_at)}
+
+</div>
+
+<div class="food-time">
+
+🚚 ${item.delivery} min
+
+</div>
+
+</div>
+
+<div class="food-vendor">
+
+🏪 ${escapeHtml(item.shop)}
+
+</div>
+
+<button
+
+class="premium-order-btn"
+
+data-order="${item.id}"
+
+>
+
+Order Now
+
+</button>
+
+</div>
+
+</div>
+
+`;
+
+      }).join("");
+
+  }catch(e){
+
+    console.error(e);
+
+    els.items.innerHTML=`
+
+<div class="card item-card show">
+
+<h3>
+
+❌ Failed to render items
+
+</h3>
+
+</div>
+
+`;
+
+  }
+
+}
+
+
+/* =========================
+   OPEN VIDEO
+========================= */
+async function captureLiveLocation() {
+
+  try {
+
+    if (!navigator.geolocation) {
+
+      showToast(
+        "Location not supported"
+      );
+
+      return;
+    }
+
+    lockButton(
+      els.liveLocationBtn,
+      "Detecting..."
+    );
+
+    navigator.geolocation.getCurrentPosition(
+
+      position => {
+
+        const lat =
+          position.coords.latitude;
+
+        const lng =
+          position.coords.longitude;
+
+        const mapUrl =
+`https://maps.google.com/?q=${lat},${lng}`;
+
+        state.liveLocation = {
+
+          lat,
+          lng,
+          mapUrl
+
+        };
+
+        els.customerAddress.value =
+          "Live location selected";
+
+        unlockButton(
+          els.liveLocationBtn,
+          "📍 Use Current Location"
+        );
+
+        showToast(
+          "✅ Live location captured"
+        );
+
+      },
+
+      error => {
+
+        console.error(error);
+
+        unlockButton(
+          els.liveLocationBtn,
+          "📍 Use Current Location"
+        );
+
+        showToast(
+          "❌ Location permission denied"
+        );
+
+      },
+
+      {
+
+        enableHighAccuracy:true,
+
+        timeout:30000,
+
+        maximumAge:0
+
+      }
+
+    );
+
+  } catch(e) {
+
+    console.error(e);
+
+    unlockButton(
+      els.liveLocationBtn,
+      "📍 Use Current Location"
+    );
+
+    showToast(
+      "❌ Failed to get location"
+    );
+  }
+}
+
+
+
+/* =========================
+   MODAL
+========================= */
+
+function openAddModal() {
+
+  els.addModal.classList.remove(
+    "hidden"
+  );
+
+  document.body.classList.add(
+    "modal-open"
+  );
+}
+
+function closeAddModal() {
+
+  els.addModal.classList.add(
+    "hidden"
+  );
+
+  document.body.classList.remove(
+    "modal-open"
+  );
+}
+
+
+
+
+
+/* =========================
+   ADD ITEM
+========================= */
+
+/* =========================
+   ADD ITEM
+========================= */
+
+async function handleAddItem(){
+
+  if(
+    els.submitItem.disabled
+  ){
+    return;
+  }
+
+  const payload={
+
+    village:
+      getVillage(),
+
+    n:
+      cleanString(
+        els.name.value,
+        80
+      ),
+
+    k:
+
+      state.activeAddCategory==="food"
+
+      ?"f"
+
+      :state.activeAddCategory==="juices"
+
+      ?"j"
+
+      :state.activeAddCategory==="fruits"
+
+      ?"fr"
+
+      :state.activeAddCategory==="sweets"
+
+      ?"s"
+
+      :state.activeAddCategory==="grocery"
+
+      ?"g"
+
+      :"gd",
+
+    p:
+      Number(
+        els.price.value
+      ),
+
+    u:
+      cleanString(
+        els.unit.value,
+        20
+      ),
+
+    q:
+      Number(
+        els.qty.value
+      ),
+
+    d:
+      Number(
+        els.time.value
+      ),
+
+    s:
+      cleanString(
+        els.shop.value,
+        60
+      ),
+
+    w:
+      cleanString(
+        els.whatsapp.value,
+        15
+      ),
+
+    y:
+      cleanString(
+        els.video.value,
+        200
+      )
+
+  };
+
+  if(payload.n.length<2){
+    showToast("Invalid Item Name");
+    return;
+  }
+
+  if(payload.s.length<2){
+    showToast("Invalid Shop Name");
+    return;
+  }
+
+  if(payload.w.length<10){
+    showToast("Invalid WhatsApp");
+    return;
+  }
+
+
+  if(
+
+    getDailyCount(payload.w)
+
+    >=
+
+    DAILY_ITEM_LIMIT
+
+  ){
+
+    showToast(
+
+      "Today's 20 item limit reached"
+
+    );
+
+    return;
+
+  }
+
+  if(payload.p<1){
+    showToast("Invalid Price");
+    return;
+  }
+
+  if(payload.q<1){
+    showToast("Invalid Quantity");
+    return;
+  }
+
+  if(
+    payload.d<1 ||
+    payload.d>1440
+  ){
+    showToast("Invalid Delivery Time");
+    return;
+  }
+
+  if(payload.u.length<1){
+    showToast("Invalid Unit");
+    return;
+  }
+
+  if(
+    !/^https:\/\/(www\.)?youtube\.com\/shorts\/[A-Za-z0-9_-]{5,}(\?.*)?$/
+      .test(payload.y)
+  ){
+    showToast("Only YouTube Shorts allowed");
+    return;
+  }
+
+  lockButton(
+    els.submitItem,
+    "Creating Payment..."
+  );
+
+  try{
+
+    /* =========================
+       CREATE PAYMENT
+    ========================= */
+
+    const paymentRes =
+      await fetch(
+
+        API_CREATE_PAYMENT,
+
+        {
+
+          method:"POST",
+
+          headers:{
+
+            "Content-Type":
+              "application/json"
+
+          },
+
+          body:
+            JSON.stringify(payload)
+
+        }
+
+      );
+
+    const payment =
+      await paymentRes.json();
+
+    if(!paymentRes.ok){
+
+      unlockButton(
+        els.submitItem,
+        "Add Item"
+      );
+
+      showToast(
+
+        payment.error ||
+
+        "Payment Failed"
+
+      );
+
+      return;
+
+    }
+
+    unlockButton(
+      els.submitItem,
+      "Pay ₹1 & Publish"
+    );
+
+    /* Close marketplace modal first */
+    closeAddModal();
+
+    /* Remove keyboard focus */
+    document.activeElement?.blur();
+
+    /* Remove body lock */
+    document.body.classList.remove("modal-open");
+    document.body.style.overflow = "";
+
+    /* Wait for UI to finish closing */
+    await new Promise(resolve => setTimeout(resolve, 400));
+
+    const razorpay =
+      new Razorpay({
+
+        key:
+          payment.key,
+
+        amount:
+          payment.amount,
+
+        currency:
+          "INR",
+
+        order_id:
+          payment.orderId,
+
+        name:
+          "Village Marketplace",
+
+        description:
+          "Publish Marketplace Item",
+
+        prefill:{
+
+          name: payload.s,
+
+          contact: payload.w
+
+        },
+
+        handler:
+          async function(response){
+
+            lockButton(
+              els.submitItem,
+              "Publishing..."
+            );
+
+            try{
+
+              const res =
+                await fetch(
+
+                  API_ADD,
+
+                  {
+
+                    method:"POST",
+
+                    headers:{
+
+                      "Content-Type":
+                        "application/json"
+
+                    },
+
+                    body:
+                      JSON.stringify({
+
+                        ...payload,
+
+                        paymentId:
+                          response.razorpay_payment_id,
+
+                        orderId:
+                          response.razorpay_order_id,
+
+                        signature:
+                          response.razorpay_signature
+
+                      })
+
+                  }
+
+                );
+
+              const data =
+                await res.json();
+
+              unlockButton(
+                els.submitItem,
+                "Add Item"
+              );
+
+              if(!res.ok){
+
+                showToast(
+
+                  data.error ||
+
+                  "Failed"
+
+                );
+
+                return;
+
+              }
+
+              showToast(
+                "✅Added.Live in 30Min"
+              );
+
+              increaseDailyCount(
+                payload.w
+              );
+
+              /* Complete UI cleanup */
+
+              closeAddModal();
+
+              document.body.classList.remove("modal-open");
+
+              document.body.style.overflow = "";
+
+              document.activeElement?.blur();
+
+              clearAddForm();
+
+              await loadItems();
+
+              state.lastVillageEtag =
+                await getVillageEtag();
+
+              /* Return user to top smoothly */
+
+              window.scrollTo(0, 0);
+
+
+            }catch(e){
+
+              console.error(e);
+
+              unlockButton(
+                els.submitItem,
+                "Add Item"
+              );
+
+              showToast(
+                "Failed to publish"
+              );
+
+            }
+
+          },
+
+        modal:{
+
+          ondismiss(){
+
+            /* Ensure everything is restored */
+
+            closeAddModal();
+
+            document.body.classList.remove("modal-open");
+
+            document.body.style.overflow = "";
+
+            unlockButton(
+              els.submitItem,
+              "Pay ₹1 & Publish"
+            );
+
+            showToast(
+              "Payment Cancelled"
+            );
+
+          }
+
+        }
+
+      });
+
+    /* Give the browser one more frame before opening Razorpay */
+
+    requestAnimationFrame(() => {
+
+      requestAnimationFrame(() => {
+
+        razorpay.open();
+
+      });
+
+    });
+
+  }catch(e){
+
+    console.error(e);
+
+    closeAddModal();
+
+    document.body.classList.remove("modal-open");
+
+    document.body.style.overflow = "";
+
+    unlockButton(
+        els.submitItem,
+        "Pay ₹1 & Publish"
+    );
+
+    showToast(
+        "Payment Failed"
+    );
+
+  }
+
+}
+
+
+/* =========================
+   ORDER
+========================= */
+
+async function handleOrder(btn){
+
+  const itemId =
+    btn.dataset.order;
+
+  const item =
+    state.allItems.find(
+      x => x.id === itemId
+    );
+
+  if(!item){
+
+    showToast(
+      "Item not found"
+    );
+
+    return;
+
+  }
+
+  state.activeOrderItem =
+    item;
+
+  const videoId =
+    getYouTubeId(
+      item.video
+    );
+
+  els.orderImage.src =
+
+    videoId
+
+      ? `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`
+
+      : "https://picsum.photos/500/500?food";
+
+  els.orderName.innerText =
+    item.name;
+
+  els.orderUnit.innerText =
+    item.unit;
+
+  els.orderPrice.innerText =
+    `₹${item.price}`;
+
+  els.orderDelivery.innerText =
+    `${item.delivery} min`;
+
+  els.orderQty.value = 1;
+
+  els.customerName.value = "";
+
+  els.customerPhone.value = "";
+
+  els.customerAddress.value = "";
+
+  state.liveLocation = null;
+
+  updateOrderTotal();
+
+  openOrderModal();
+
+}
+
+
+
+
+
+
+
+
+
+/* =========================
+   SLIDER
+========================= */
+
+function startSlider() {
+
+  if (
+    state.sliderStarted ||
+    !els.slides
+  ) return;
+
+  state.sliderStarted = true;
+
+  const total =
+    els.slides.children.length;
+
+  els.sliderDots.innerHTML =
+    Array(total)
+    .fill(0)
+    .map((_,i)=>`
+      <div class="${
+        i === 0
+          ? "active"
+          : ""
+      }"></div>
+    `).join("");
+
+  setInterval(() => {
+
+    state.sliderIndex =
+      (state.sliderIndex + 1)
+      % total;
+
+    els.slides.style.transform =
+      `translateX(-${
+        state.sliderIndex * 100
+      }%)`;
+
+    document
+      .querySelectorAll(
+        "#sliderDots div"
+      )
+      .forEach((dot,i)=>{
+
+        dot.classList.toggle(
+          "active",
+          i === state.sliderIndex
+        );
+      });
+
+  }, 4000);
+}
+
+
+
+
+/* =========================
+   AUTO REFRESH
+========================= */
+
+function startAutoRefresh(){
+
+  clearInterval(
+    state.autoRefreshTimer
+  );
+
+  state.autoRefreshTimer =
+    setInterval(
+      async()=>{
+
+        if(
+          document.body.classList.contains(
+            "modal-open"
+          )
+        ){
+          return;
+        }
+
+        await loadItems();
+
+      },
+      300000
+    );
+
+}
+
+/* =========================
+   PULL REFRESH
+========================= */
+
+function setupPullRefresh() {
+
+  let startY = 0;
+
+  window.addEventListener(
+    "touchstart",
+    e => {
+
+      startY =
+        e.touches[0].clientY;
+    },
+    { passive: true }
+  );
+
+  window.addEventListener(
+    "touchend",
+    async e => {
+
+      const endY =
+        e.changedTouches[0]
+          .clientY;
+
+      if (
+        window.scrollY === 0 &&
+        endY - startY > 120
+      ) {
+
+        haptic();
+
+        await refreshItems();
+      }
+    },
+    { passive: true }
+  );
+}
+
+/* =========================
+   OFFLINE
+========================= */
+
+function setupOfflineDetection() {
+
+  const update = () => {
+
+    if (navigator.onLine) {
+
+      els.offlineBar
+        .classList
+        .add("hidden");
+
+    } else {
+
+      els.offlineBar
+        .classList
+        .remove("hidden");
+    }
+  };
+
+  window.addEventListener(
+    "online",
+    update
+  );
+
+  window.addEventListener(
+    "offline",
+    update
+  );
+
+  update();
+}
+
+/* =========================
+   VISIBILITY REFRESH
+========================= */
+
+
+
+
+/* =========================
+   FORM RESET
+========================= */
+
+function clearAddForm() {
+
+  [
+
+    els.name,
+    els.price,
+    els.unit,
+    els.qty,
+    els.shop,
+    els.whatsapp,
+    els.video
+  ].forEach(el => {
+
+    el.value = "";
+  });
+
+
+}
+
+/* =========================
+   BUTTON LOCK
+========================= */
+
+function lockButton(
+  btn,
+  text
+) {
+
+  btn.disabled = true;
+
+  btn.dataset.old =
+    btn.innerText;
+
+  btn.innerText = text;
+}
+
+function unlockButton(
+  btn,
+  text
+) {
+
+  btn.disabled = false;
+
+  btn.innerText =
+    text || btn.dataset.old;
+}
+
+/* =========================
+   TOAST
+========================= */
+
+function showToast(msg) {
+
+  els.toast.innerText = msg;
+
+  els.toast.classList.add(
+    "show"
+  );
+
+  clearTimeout(
+    window.__toastTimer
+  );
+
+  window.__toastTimer =
+    setTimeout(() => {
+
+      els.toast.classList.remove(
+        "show"
+      );
+
+    }, 2200);
+}
+
+/* =========================
+   HAPTIC
+========================= */
+
+function haptic() {
+
+  if (navigator.vibrate) {
+
+    navigator.vibrate(15);
+  }
+}
+
+/* =========================
+   UTILS
+========================= */
+
+/* =========================
+   CLEAN STRING
+========================= */
+
+function cleanString(
+  value,
+  max = 100
+){
+
+  if(
+    value === null ||
+    value === undefined
+  ){
+    return "";
+  }
+
+  return String(value)
+
+    .replace(/<[^>]*>/g, "")
+
+    .replace(
+      /[\x00-\x1F\x7F]/g,
+      ""
+    )
+
+    .replace(/\s+/g, " ")
+
+    .trim()
+
+    .slice(0, max);
+}
+
+
+function escapeHtml(text){
+
+  return String(text ?? "")
+
+    .replace(/&/g,"&amp;")
+    .replace(/</g,"&lt;")
+    .replace(/>/g,"&gt;")
+    .replace(/"/g,"&quot;")
+    .replace(/'/g,"&#39;");
+
+}
+
+
+function getYouTubeId(url) {
+
+  try {
+
+    if (!url) return "";
+
+    /* SHORTS */
+
+    if (
+      url.includes("/shorts/")
+    ) {
+
+      return url
+        .split("/shorts/")[1]
+        .split("?")[0]
+        .trim();
+    }
+
+    /* NORMAL */
+
+    const u =
+      new URL(url);
+
+    if (
+      u.hostname.includes(
+        "youtu.be"
+      )
+    ) {
+
+      return u.pathname
+        .replace("/", "")
+        .trim();
+    }
+
+    return (
+      u.searchParams.get("v")
+      || ""
+    ).trim();
+
+  } catch {
+
+    return "";
+  }
+}
+
+
+
+function formatItemTime(ts){
+
+  try{
+
+    if(!ts){
+      return "";
+    }
+
+    return new Date(ts)
+      .toLocaleString(
+        "en-IN",
+        {
+          hour:"numeric",
+          hour12:true
+        }
+      )
+      .replace(/\s/g,"");
+
+  }catch{
+
+    return "";
+  }
+}
+
+
+
+/* =========================
+   DISTANCE
+========================= */
+
+
+/* =========================
+   ORDER MODAL
+========================= */
+
+function openOrderModal() {
+
+  els.orderModal.classList.remove(
+    "hidden"
+  );
+
+  document.body.classList.add(
+    "modal-open"
+  );
+}
+
+function closeOrderModal() {
+
+  els.orderModal.classList.add(
+    "hidden"
+  );
+
+  document.body.classList.remove(
+    "modal-open"
+  );
+}
+
+/* =========================
+   UPDATE TOTAL
+========================= */
+
+function updateOrderTotal() {
+
+  const item =
+    state.activeOrderItem;
+
+  if (!item) return;
+
+  const qty =
+    Math.max(
+      1,
+      Number(
+        els.orderQty.value || 1
+      )
+    );
+
+  const total =
+    Math.max(
+      1,
+      qty * Number(item.price)
+    );
+
+  els.orderTotal.innerText =
+    `₹${total}`;
+}
+
+/* =========================
+   PROCESS ORDER
+========================= */
+/* =========================
+   PROCESS ORDER
+========================= */
+
+function processOrder(){
+
+  const item =
+    state.activeOrderItem;
+
+  if(!item){
+
+    showToast(
+      "Item not found"
+    );
+
+    return;
+
+  }
+
+  const name =
+    cleanString(
+      els.customerName.value,
+      60
+    );
+
+  const phone =
+    cleanString(
+      els.customerPhone.value,
+      15
+    );
+
+  const address =
+    cleanString(
+      els.customerAddress.value,
+      300
+    );
+
+  const qty =
+    Math.max(
+      1,
+      Number(
+        els.orderQty.value || 1
+      )
+    );
+
+  if(name.length < 2){
+
+    showToast(
+      "Enter your name"
+    );
+
+    return;
+
+  }
+
+  if(!/^\d{10}$/.test(phone)){
+
+    showToast(
+      "Enter valid phone number"
+    );
+
+    return;
+
+  }
+
+  if(
+    address.length < 5 &&
+    !state.liveLocation
+  ){
+
+    showToast(
+      "Enter address or use live location"
+    );
+
+    return;
+
+  }
+
+  const village =
+    getVillage();
+
+  let finalAddress =
+    address;
+
+  if(
+    state.liveLocation
+  ){
+
+    finalAddress +=
+
+`\n\nLocation:
+${state.liveLocation.mapUrl}`;
+
+  }
+
+  const message =
+
+`Hello,
+
+I want to order this item.
+
+Village:
+${village}
+
+Item:
+${item.name}
+
+Price:
+₹${item.price}/${item.unit}
+
+Quantity:
+${qty}
+
+Total:
+₹${qty * item.price}
+
+Shop:
+${item.shop}
+
+Customer:
+${name}
+
+Phone:
+${phone}
+
+Address:
+${finalAddress}
+
+Page:
+${location.href}`;
+
+  window.open(
+
+`https://wa.me/91${item.whatsapp}?text=${encodeURIComponent(message)}`,
+
+"_blank"
+
+  );
+
+  closeOrderModal();
+
+  showToast(
+    "Opening WhatsApp..."
+  );
+
+}
+
+/* =========================================================
+   GLOBAL FOOTER MODAL SYSTEM
+========================================================= */
+
+function openModal(id){
+
+  const modal =
+    document.getElementById(id);
+
+  if(!modal) return;
+
+  modal.classList.remove(
+    "hidden"
+  );
+
+  document.body.classList.add(
+    "modal-open"
+  );
+}
+
+function closeModal(id){
+
+  const modal =
+    document.getElementById(id);
+
+  if(!modal) return;
+
+  modal.classList.add(
+    "hidden"
+  );
+
+  document.body.classList.remove(
+    "modal-open"
+  );
+}
+
+/* =========================================================
+   GLOBAL EVENT DELEGATION
+========================================================= */
+
+document.addEventListener(
+  "click",
+  e => {
+
+    /* =====================================================
+       OPEN MODAL
+    ===================================================== */
+
+    const modalBtn =
+      e.target.closest(
+        "[data-modal]"
+      );
+
+    if(modalBtn){
+
+      openModal(
+        modalBtn.dataset.modal
+      );
+
+      return;
+    }
+
+    /* =====================================================
+       OPEN EXTERNAL LINKS
+    ===================================================== */
+
+    const linkBtn =
+      e.target.closest(
+        "[data-link]"
+      );
+
+    if(linkBtn){
+
+      window.open(
+        linkBtn.dataset.link,
+        "_blank"
+      );
+
+      return;
+    }
+
+    /* =====================================================
+       HOW APP WORKS
+    ===================================================== */
+
+    const howBtn =
+      e.target.closest(
+        "[data-action='how']"
+      );
+
+    if(howBtn){
+
+      openModal(
+        "howWorksModal"
+      );
+
+      /* LOAD VIDEO ONLY WHEN OPEN */
+
+      const frame =
+        document.getElementById(
+          "howWorksFrame"
+        );
+
+      if(
+        frame &&
+        !frame.src
+      ){
+
+        frame.src =
+"https://www.youtube.com/embed/YOUR_VIDEO_ID?autoplay=1";
+      }
+
+      return;
+    }
+
+    /* =====================================================
+       CLOSE MODAL
+    ===================================================== */
+
+    const closeBtn =
+      e.target.closest(
+        "[data-close]"
+      );
+
+    if(closeBtn){
+
+      const modalId =
+        closeBtn.dataset.close;
+
+      /* STOP VIDEO */
+
+      if(
+        modalId ===
+        "howWorksModal"
+      ){
+
+        const frame =
+          document.getElementById(
+            "howWorksFrame"
+          );
+
+        if(frame){
+
+          frame.src = "";
+        }
+      }
+
+      closeModal(modalId);
+
+      return;
+    }
+
+    /* =====================================================
+       OUTSIDE CLICK CLOSE
+    ===================================================== */
+
+    const modal =
+      e.target.closest(
+        ".modal"
+      );
+
+    if(
+      modal &&
+      e.target === modal
+    ){
+
+      /* STOP VIDEO */
+
+      if(
+        modal.id ===
+        "howWorksModal"
+      ){
+
+        const frame =
+          document.getElementById(
+            "howWorksFrame"
+          );
+
+        if(frame){
+
+          frame.src = "";
+        }
+      }
+
+      modal.classList.add(
+        "hidden"
+      );
+
+      document.body.classList.remove(
+        "modal-open"
+      );
+    }
+  }
+);
+
+
+
+
+/* =========================================================
+   VIDEO MODAL
+========================================================= */
+
+document.addEventListener(
+  "click",
+  e => {
+
+    const close =
+      e.target.closest(
+        "[data-close-video]"
+      );
+
+    if(close){
+
+      closeVideoModal();
+
+      return;
+    }
+
+    const modal =
+      document.getElementById(
+        "videoModal"
+      );
+
+    if(
+      modal &&
+      e.target === modal
+    ){
+
+      closeVideoModal();
+    }
+  }
+);
+
+function closeVideoModal(){
+
+  const modal =
+    document.getElementById(
+      "videoModal"
+    );
+
+  const frame =
+    document.getElementById(
+      "videoFrame"
+    );
+
+  if(modal){
+
+    modal.classList.add(
+      "hidden"
+    );
+  }
+
+  document.body.classList.remove(
+    "modal-open"
+  );
+
+  /* FULL VIDEO CLEANUP */
+
+  if(frame){
+
+    frame.src = "";
+  }
+
+  /* CLEAR AUTO CLOSE TIMER */
+
+  clearTimeout(
+    window.__videoTimer
+  );
+}
+
+
+
