@@ -1,1 +1,1118 @@
-const _0x450112=_0x19bf;(function(_0x212f6b,_0x156ba7){const _0x6e72f1=_0x19bf,_0xc73eb2=_0x212f6b();while(!![]){try{const _0x47b76e=-parseInt(_0x6e72f1(0x29a))/0x1*(-parseInt(_0x6e72f1(0x280))/0x2)+-parseInt(_0x6e72f1(0x21e))/0x3*(parseInt(_0x6e72f1(0x2ac))/0x4)+-parseInt(_0x6e72f1(0x1fb))/0x5+parseInt(_0x6e72f1(0x1f5))/0x6*(-parseInt(_0x6e72f1(0x25e))/0x7)+-parseInt(_0x6e72f1(0x22b))/0x8+parseInt(_0x6e72f1(0x323))/0x9*(-parseInt(_0x6e72f1(0x2b6))/0xa)+parseInt(_0x6e72f1(0x1f1))/0xb;if(_0x47b76e===_0x156ba7)break;else _0xc73eb2['push'](_0xc73eb2['shift']());}catch(_0x5b3b61){_0xc73eb2['push'](_0xc73eb2['shift']());}}}(_0xac28,0x4f0c7));const installBtn=document[_0x450112(0x2c3)+_0x450112(0x26e)](_0x450112(0x292)+'tn'),backButton=document[_0x450112(0x2c3)+_0x450112(0x26e)]('backButt'+'on'),appsGrid=document[_0x450112(0x2c3)+_0x450112(0x26e)]('appsGrid'),featuredApp=document[_0x450112(0x2c3)+'ntById'](_0x450112(0x20e)+'App'),notificationsFeed=document[_0x450112(0x2c3)+_0x450112(0x26e)](_0x450112(0x31c)+'tionsFee'+'d'),governmentGrid=document[_0x450112(0x2c3)+_0x450112(0x26e)](_0x450112(0x251)+_0x450112(0x324)),tollGrid=document['getEleme'+_0x450112(0x26e)]('tollGrid'),videosGrid=document['getEleme'+_0x450112(0x26e)](_0x450112(0x22e)+'id'),render=((()=>{const _0x332b5f=_0x450112,_0x4c106f=(_0x3ca37a,_0x55f964)=>_0x332b5f(0x23f)+_0x332b5f(0x222)+'\x22appCard'+_0x332b5f(0x22d)+_0x332b5f(0x2cf)+_0x332b5f(0x238)+_0x332b5f(0x27a)+_0x332b5f(0x252)+_0x332b5f(0x32c)+_0x332b5f(0x231)+'\x20\x20\x20\x20\x20\x20sr'+_0x332b5f(0x2a4)+_0x3ca37a[_0x332b5f(0x307)]+(_0x332b5f(0x210)+'\x20\x20alt=\x22')+_0x3ca37a[_0x332b5f(0x2a0)]+(_0x332b5f(0x210)+_0x332b5f(0x29d)+_0x332b5f(0x200)+'\x22\x0a\x20\x20\x20\x20\x20\x20'+'\x20\x20loadin'+'g=\x22lazy\x22'+_0x332b5f(0x2bc)+_0x332b5f(0x1f4)+_0x332b5f(0x2b7)+_0x332b5f(0x210)+_0x332b5f(0x32c)+_0x332b5f(0x2ee)+'ass=\x22app'+'Info\x22>\x0a\x0a'+_0x332b5f(0x257)+_0x332b5f(0x331)+_0x332b5f(0x329)+'ag\x22>\x0a\x20\x20\x20'+_0x332b5f(0x225))+_0x3ca37a[_0x332b5f(0x212)]+(_0x332b5f(0x2bc)+'\x20</div>\x0a'+_0x332b5f(0x2bc)+_0x332b5f(0x24c))+_0x3ca37a['name']+('</h3>\x0a\x0a\x20'+'\x20\x20\x20\x20\x20\x20\x20<'+'p>')+_0x3ca37a['descript'+_0x332b5f(0x332)]+(_0x332b5f(0x206)+'\x20\x20\x20\x20\x20\x20<d'+_0x332b5f(0x308)+_0x332b5f(0x2d8)+_0x332b5f(0x283)+_0x332b5f(0x2bc)+_0x332b5f(0x2c8)+_0x332b5f(0x32f)+_0x332b5f(0x2fd)+'lass=\x22op'+_0x332b5f(0x258)+_0x332b5f(0x2d5)+_0x332b5f(0x23e)+_0x332b5f(0x310)+_0x332b5f(0x1fc)+_0x332b5f(0x257)+_0x332b5f(0x1fd)+_0x332b5f(0x2c1))+_0x3ca37a[_0x332b5f(0x321)]+(_0x332b5f(0x210)+_0x332b5f(0x2d9)+'\x20\x20\x20\x20\x20\x20\x20\x20'+'\x20\x20')+_0x55f964+(_0x332b5f(0x2bc)+_0x332b5f(0x2e0)+_0x332b5f(0x23b)+'\x20\x20\x20\x20\x20\x20</'+_0x332b5f(0x24a)+_0x332b5f(0x2f6)+_0x332b5f(0x316)+_0x332b5f(0x2d0)+'\x20');return{'app':_0x743461=>_0x4c106f(_0x743461,_0x332b5f(0x217)),'government':_0x11b34a=>_0x4c106f(_0x11b34a,_0x332b5f(0x2d4)+_0x332b5f(0x30c)),'toll':_0x39aee9=>_0x332b5f(0x2bc)+'\x20<div\x0a\x20\x20'+_0x332b5f(0x257)+_0x332b5f(0x2d7)+'ppCard\x22\x0a'+_0x332b5f(0x257)+_0x332b5f(0x273)+_0x332b5f(0x29e)+_0x39aee9[_0x332b5f(0x220)]+('\x22\x0a\x20\x20\x20\x20\x20\x20'+'\x20\x20\x20\x20role'+_0x332b5f(0x2c4)+'\x22\x0a\x20\x20\x20\x20\x20\x20'+'\x20\x20\x20\x20tabi'+_0x332b5f(0x301)+_0x332b5f(0x2bc)+'\x20>\x0a\x0a\x20\x20\x20\x20'+'\x20\x20\x20\x20\x20\x20<d'+_0x332b5f(0x308)+_0x332b5f(0x2f3)+'dGlow\x22><'+_0x332b5f(0x21a)+_0x332b5f(0x257)+'\x20<div\x20cl'+_0x332b5f(0x209)+_0x332b5f(0x2fb)+'\x20\x20\x20\x20\x20\x20\x20\x20'+_0x332b5f(0x2a6)+_0x332b5f(0x2ab)+_0x332b5f(0x232)+_0x332b5f(0x2bc)+_0x332b5f(0x225))+_0x39aee9[_0x332b5f(0x307)]+(_0x332b5f(0x2bc)+_0x332b5f(0x25c)+_0x332b5f(0x31d)+_0x332b5f(0x257)+_0x332b5f(0x29f)+_0x332b5f(0x257)+'\x20\x20\x20\x20')+_0x39aee9[_0x332b5f(0x264)]+(_0x332b5f(0x2bc)+_0x332b5f(0x271)+_0x332b5f(0x20f)+_0x332b5f(0x257)+_0x332b5f(0x24d)+_0x332b5f(0x257)+'\x20\x20')+_0x39aee9[_0x332b5f(0x28e)+_0x332b5f(0x332)]+(_0x332b5f(0x2bc)+_0x332b5f(0x1f7)+_0x332b5f(0x32c)+_0x332b5f(0x312)+_0x332b5f(0x285)+_0x332b5f(0x26b)+_0x332b5f(0x260)+_0x332b5f(0x20d)+_0x332b5f(0x257)+'<button\x0a'+'\x20\x20\x20\x20\x20\x20\x20\x20'+_0x332b5f(0x257)+_0x332b5f(0x228)+_0x332b5f(0x30f)+'ton\x22\x0a\x20\x20\x20'+_0x332b5f(0x257)+'\x20\x20\x20\x20\x20typ'+_0x332b5f(0x267)+_0x332b5f(0x2d5)+_0x332b5f(0x257)+'\x20>\x0a\x20\x20\x20\x20\x20'+_0x332b5f(0x257)+_0x332b5f(0x2b3)+'l\x20')+_0x39aee9['number']+(_0x332b5f(0x2bc)+_0x332b5f(0x312)+_0x332b5f(0x322)+_0x332b5f(0x20d)+'\x20\x20\x20\x20\x20\x20</'+_0x332b5f(0x24a)+'\x20\x20\x20\x20\x20\x20\x20\x20'+_0x332b5f(0x30b)+_0x332b5f(0x257)+_0x332b5f(0x2d0)+_0x332b5f(0x2a2)),'featured':_0x55e9b5=>'\x0a\x20\x20\x20\x20\x20\x20\x20'+'\x20<div\x20cl'+'ass=\x22fea'+_0x332b5f(0x226)+'d\x22>\x0a\x0a\x20\x20\x20'+_0x332b5f(0x312)+_0x332b5f(0x285)+_0x332b5f(0x2e5)+_0x332b5f(0x26a)+_0x332b5f(0x208)+'\x0a\x20\x20\x20\x20\x20\x20\x20'+_0x332b5f(0x317)+_0x332b5f(0x277)+_0x332b5f(0x295)+_0x332b5f(0x24e)+'\x22>\x0a\x0a\x20\x20\x20\x20'+_0x332b5f(0x257)+_0x332b5f(0x32e)+_0x332b5f(0x257)+'\x20\x20\x20src=\x22'+_0x55e9b5[_0x332b5f(0x307)]+(_0x332b5f(0x210)+'\x20\x20\x20\x20\x20\x20\x20\x20'+'alt=\x22')+_0x55e9b5[_0x332b5f(0x2a0)]+(_0x332b5f(0x210)+_0x332b5f(0x257)+_0x332b5f(0x240)+_0x332b5f(0x276)+_0x332b5f(0x257)+_0x332b5f(0x23a)+_0x332b5f(0x302)+_0x332b5f(0x242)+_0x332b5f(0x257)+_0x332b5f(0x266)+_0x332b5f(0x257)+'</div>\x0a\x0a'+'\x20\x20\x20\x20\x20\x20\x20\x20'+_0x332b5f(0x2cf)+_0x332b5f(0x313)+_0x332b5f(0x1fe)+_0x332b5f(0x27c)+_0x332b5f(0x2bc)+_0x332b5f(0x25d)+'v\x20class='+'\x22feature'+_0x332b5f(0x2cd)+'\x0a\x20\x20\x20\x20\x20\x20\x20'+_0x332b5f(0x225))+(_0x55e9b5[_0x332b5f(0x20c)]||'FEATURED')+(_0x332b5f(0x2bc)+_0x332b5f(0x25c)+_0x332b5f(0x31d)+'\x20\x20\x20\x20\x20\x20\x20\x20'+_0x332b5f(0x29f)+_0x332b5f(0x257)+'\x20\x20\x20\x20')+_0x55e9b5[_0x332b5f(0x2a0)]+(_0x332b5f(0x2bc)+_0x332b5f(0x271)+_0x332b5f(0x20f)+_0x332b5f(0x257)+_0x332b5f(0x24d)+'\x20\x20\x20\x20\x20\x20\x20\x20'+'\x20\x20')+_0x55e9b5[_0x332b5f(0x28e)+_0x332b5f(0x332)]+('\x0a\x20\x20\x20\x20\x20\x20\x20'+_0x332b5f(0x1f7)+'>\x0a\x0a\x20\x20\x20\x20\x20'+_0x332b5f(0x312)+'div\x20clas'+_0x332b5f(0x26b)+_0x332b5f(0x260)+_0x332b5f(0x20d)+_0x332b5f(0x257)+_0x332b5f(0x233)+_0x332b5f(0x257)+_0x332b5f(0x257)+_0x332b5f(0x228)+_0x332b5f(0x30f)+_0x332b5f(0x1fc)+_0x332b5f(0x257)+_0x332b5f(0x2a9)+_0x332b5f(0x267)+'n\x22\x0a\x20\x20\x20\x20\x20'+_0x332b5f(0x257)+_0x332b5f(0x2ae)+_0x332b5f(0x1f0))+_0x55e9b5[_0x332b5f(0x321)]+(_0x332b5f(0x210)+_0x332b5f(0x257)+_0x332b5f(0x2f0)+_0x332b5f(0x257)+_0x332b5f(0x27b)+_0x332b5f(0x281)+_0x332b5f(0x259)+_0x332b5f(0x257)+_0x332b5f(0x1f6)+_0x332b5f(0x32c)+_0x332b5f(0x312)+_0x332b5f(0x21a)+_0x332b5f(0x257)+'\x20</div>\x0a'+'\x0a\x20\x20\x20\x20\x20\x20\x20'+'\x20</div>\x0a'+_0x332b5f(0x227)),'notification':_0x4ec937=>_0x332b5f(0x2bc)+_0x332b5f(0x2fc)+'\x20\x20\x20\x20\x20\x20\x20\x20'+'class=\x22n'+_0x332b5f(0x272)+'ionCard\x22'+_0x332b5f(0x2bc)+'\x20\x20\x20data-'+_0x332b5f(0x1f0)+(_0x4ec937[_0x332b5f(0x321)]||'')+(_0x332b5f(0x210)+_0x332b5f(0x2e8)+_0x332b5f(0x2c4)+_0x332b5f(0x210)+_0x332b5f(0x2db)+'ndex=\x220\x22'+'\x0a\x20\x20\x20\x20\x20\x20\x20'+_0x332b5f(0x29c)+'\x20\x20\x20\x20\x20\x20<d'+'iv\x20class'+_0x332b5f(0x282)+_0x332b5f(0x31b)+_0x332b5f(0x256)+_0x332b5f(0x316)+_0x332b5f(0x27f)+'iv\x20class'+_0x332b5f(0x282)+_0x332b5f(0x2ba)+_0x332b5f(0x1ef)+'\x20\x20\x20\x20\x20\x20\x20\x20'+'\x20<div\x20cl'+_0x332b5f(0x2bb)+_0x332b5f(0x219)+'nBadge\x22>'+_0x332b5f(0x2bc)+_0x332b5f(0x225))+(_0x4ec937[_0x332b5f(0x20c)]||_0x332b5f(0x2da))+(_0x332b5f(0x2bc)+_0x332b5f(0x25c)+_0x332b5f(0x31d)+_0x332b5f(0x257)+_0x332b5f(0x2ee)+_0x332b5f(0x2bb)+_0x332b5f(0x219)+_0x332b5f(0x2bf)+'\x20\x20\x20\x20\x20\x20\x20\x20'+_0x332b5f(0x227))+(_0x4ec937[_0x332b5f(0x230)]||_0x332b5f(0x31f))+(_0x332b5f(0x2bc)+'\x20\x20\x20\x20\x20</d'+_0x332b5f(0x31d)+'\x20\x20\x20\x20\x20\x20\x20<'+_0x332b5f(0x21a)+_0x332b5f(0x257)+_0x332b5f(0x29f)+_0x332b5f(0x257)+'\x20\x20')+_0x4ec937['title']+(_0x332b5f(0x2bc)+_0x332b5f(0x2f8)+'\x0a\x0a\x20\x20\x20\x20\x20\x20'+'\x20\x20\x20\x20<p>\x0a'+_0x332b5f(0x257)+_0x332b5f(0x21d))+_0x4ec937['descript'+'ion']+(_0x332b5f(0x2bc)+_0x332b5f(0x2ef)+_0x332b5f(0x2bc)+'\x20</div>\x0a'+_0x332b5f(0x227)),'video'(_0x290785){const _0x377bbf=_0x332b5f,_0x16f5b8=String(_0x290785[_0x377bbf(0x20b)]||'')[_0x377bbf(0x2e6)]();if(!_0x16f5b8)return'';let _0x41b7d6='',_0x4c74d9=!0x1;try{const _0x50858c=new URL(_0x16f5b8);if('www.yout'+_0x377bbf(0x2dd)===_0x50858c[_0x377bbf(0x204)]||'youtube.'+_0x377bbf(0x218)===_0x50858c['hostname']||_0x377bbf(0x289)+_0x377bbf(0x255)===_0x50858c[_0x377bbf(0x204)]){const _0x4f77f2=_0x50858c[_0x377bbf(0x2d6)]['split']('/')[_0x377bbf(0x207)](Boolean);_0x377bbf(0x2b2)===_0x4f77f2[0x0]&&_0x4f77f2[0x1]&&(_0x41b7d6=_0x4f77f2[0x1],_0x4c74d9=!0x0),_0x41b7d6||'/watch'!==_0x50858c[_0x377bbf(0x2d6)]||(_0x41b7d6=_0x50858c[_0x377bbf(0x284)+_0x377bbf(0x309)]['get']('v')||''),!_0x41b7d6&&'embed'===_0x4f77f2[0x0]&&_0x4f77f2[0x1]&&(_0x41b7d6=_0x4f77f2[0x1]);}_0x41b7d6||_0x377bbf(0x2fa)!==_0x50858c[_0x377bbf(0x204)]&&'www.yout'+_0x377bbf(0x1fa)!==_0x50858c[_0x377bbf(0x204)]||(_0x41b7d6=_0x50858c[_0x377bbf(0x2d6)][_0x377bbf(0x261)]('/')[_0x377bbf(0x207)](Boolean)[0x0]||'');}catch(_0x49aa14){return console[_0x377bbf(0x325)]('Invalid\x20'+_0x377bbf(0x1f8)+_0x377bbf(0x2aa),_0x16f5b8),'';}if(_0x41b7d6=_0x41b7d6[_0x377bbf(0x261)]('?')[0x0][_0x377bbf(0x261)]('&')[0x0]['trim'](),!_0x41b7d6)return'';const _0x6d9c7b=_0x377bbf(0x268)+'www.yout'+_0x377bbf(0x2b9)+_0x377bbf(0x2dc)+_0x377bbf(0x279)+encodeURIComponent(_0x41b7d6)+('?autopla'+_0x377bbf(0x330)+_0x377bbf(0x213)+_0x377bbf(0x244)+'modestbr'+'anding=1'),_0x3abd8e=_0x377bbf(0x268)+_0x377bbf(0x22f)+_0x377bbf(0x1f3)+encodeURIComponent(_0x41b7d6)+(_0x377bbf(0x2b4)+'efault.j'+'pg');return'\x0a\x20\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x293)+'e\x0a\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x2c2)+_0x377bbf(0x318)+_0x377bbf(0x314)+(_0x4c74d9?'videoCar'+_0x377bbf(0x2a7):_0x377bbf(0x31a)+_0x377bbf(0x337))+(_0x377bbf(0x210)+_0x377bbf(0x2df)+_0x377bbf(0x291)+'d=\x22')+_0x41b7d6+(_0x377bbf(0x210)+_0x377bbf(0x2df)+'-video-s'+'rc=\x22')+_0x6d9c7b+('\x22\x0a\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x22c)+_0x377bbf(0x312)+'div\x20clas'+_0x377bbf(0x318)+_0x377bbf(0x2be)+_0x377bbf(0x21f)+_0x377bbf(0x257)+_0x377bbf(0x2c7)+'n\x0a\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x257)+_0x377bbf(0x2e2)+_0x377bbf(0x249)+_0x377bbf(0x2cb)+'\x20\x20\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x2ad)+_0x377bbf(0x275)+_0x377bbf(0x257)+_0x377bbf(0x2f9)+_0x377bbf(0x1f2)+'=\x22Play\x20')+(_0x290785['title']||_0x377bbf(0x221))+(_0x377bbf(0x210)+'\x20\x20\x20\x20\x20\x20>\x0a'+'\x0a\x20\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x312)+_0x377bbf(0x2b5)+_0x377bbf(0x257)+_0x377bbf(0x2ff)+'\x22')+_0x3abd8e+(_0x377bbf(0x210)+_0x377bbf(0x257)+_0x377bbf(0x28b)+_0x377bbf(0x2bc)+_0x377bbf(0x257)+_0x377bbf(0x2ab)+_0x377bbf(0x224)+'mbnail\x22\x0a'+_0x377bbf(0x257)+_0x377bbf(0x257)+'loading='+_0x377bbf(0x32b)+'\x20\x20\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x239)+'ecoding='+'\x22async\x22\x0a'+_0x377bbf(0x257)+_0x377bbf(0x257)+_0x377bbf(0x2d2)+_0x377bbf(0x28a)+'error=nu'+_0x377bbf(0x32d)+_0x377bbf(0x2e4)+_0x377bbf(0x29b)+_0x377bbf(0x248)+'/vi/')+encodeURIComponent(_0x41b7d6)+(_0x377bbf(0x265)+_0x377bbf(0x2eb)+_0x377bbf(0x210)+_0x377bbf(0x257)+'>\x0a\x0a\x20\x20\x20\x20\x20'+_0x377bbf(0x257)+'\x20<span\x0a\x20'+_0x377bbf(0x257)+_0x377bbf(0x2fd)+_0x377bbf(0x254)+'deoPlayB'+'utton\x22\x0a\x20'+_0x377bbf(0x257)+_0x377bbf(0x2f1)+'ria-hidd'+'en=\x22true'+_0x377bbf(0x210)+_0x377bbf(0x257)+_0x377bbf(0x2f0)+_0x377bbf(0x257)+_0x377bbf(0x2f4)+_0x377bbf(0x257)+_0x377bbf(0x2ea)+_0x377bbf(0x32c)+_0x377bbf(0x312)+_0x377bbf(0x322)+_0x377bbf(0x20d)+'\x20\x20\x20\x20</di'+_0x377bbf(0x215)+_0x377bbf(0x312)+_0x377bbf(0x285)+_0x377bbf(0x318)+_0x377bbf(0x236)+_0x377bbf(0x32c)+'\x20\x20\x20\x20\x20\x20\x20')+(_0x290785['title']?_0x377bbf(0x2bc)+_0x377bbf(0x257)+'\x20\x20\x20<h3>\x0a'+'\x20\x20\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x257)+_0x377bbf(0x21d)+_0x290785[_0x377bbf(0x264)]+(_0x377bbf(0x2bc)+_0x377bbf(0x257)+_0x377bbf(0x2f8)+_0x377bbf(0x2bc)+_0x377bbf(0x257)+'\x20'):'')+(_0x377bbf(0x20d)+_0x377bbf(0x227))+(_0x290785[_0x377bbf(0x28e)+_0x377bbf(0x332)]?'\x0a\x20\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x257)+_0x377bbf(0x278)+_0x377bbf(0x257)+'\x20\x20\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x2b1)+_0x290785[_0x377bbf(0x28e)+'ion']+('\x0a\x20\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x257)+'\x20\x20\x20</p>\x0a'+_0x377bbf(0x257)+_0x377bbf(0x257)):'')+('\x0a\x0a\x20\x20\x20\x20\x20\x20'+_0x377bbf(0x2f6)+_0x377bbf(0x316)+'\x20\x20\x20\x20</ar'+_0x377bbf(0x262)+'\x20\x20\x20\x20\x20');}};})());async function loadData(){const _0x33ae17=_0x450112;try{const _0x5ac54b={};_0x5ac54b[_0x33ae17(0x2ca)]='default';const _0x3256c5=await fetch('apps.jso'+'n',_0x5ac54b);if(!_0x3256c5['ok'])throw new Error(_0x33ae17(0x294)+'n\x20return'+_0x33ae17(0x286)+_0x3256c5[_0x33ae17(0x303)]);const _0x25f451=await _0x3256c5[_0x33ae17(0x326)]();if(!Array['isArray'](_0x25f451))throw new Error(_0x33ae17(0x294)+_0x33ae17(0x28d)+_0x33ae17(0x246)+_0x33ae17(0x333));let _0x259dcc='',_0x3181b8='',_0x1e18b9='',_0x57961b='',_0x3b839f='',_0x2004e5='';for(const _0x222d56 of _0x25f451)_0x222d56&&'object'==typeof _0x222d56&&('video'!==_0x222d56['type']?void 0x0===_0x222d56[_0x33ae17(0x230)]?void 0x0===_0x222d56[_0x33ae17(0x220)]?void 0x0===_0x222d56[_0x33ae17(0x20e)]?_0x1e18b9+=render[_0x33ae17(0x251)+'nt'](_0x222d56):(_0x3181b8+=render[_0x33ae17(0x25a)](_0x222d56),!0x0===_0x222d56[_0x33ae17(0x20e)]&&(_0x259dcc=render[_0x33ae17(0x20e)](_0x222d56))):_0x57961b+=render[_0x33ae17(0x297)](_0x222d56):_0x3b839f+=render[_0x33ae17(0x31c)+_0x33ae17(0x28f)](_0x222d56):_0x2004e5+=render['video'](_0x222d56));featuredApp&&_0x259dcc&&(featuredApp[_0x33ae17(0x2c6)+'L']=_0x259dcc),appsGrid&&(appsGrid['innerHTM'+'L']=_0x3181b8),governmentGrid&&(governmentGrid['innerHTM'+'L']=_0x1e18b9),tollGrid&&(tollGrid[_0x33ae17(0x2c6)+'L']=_0x57961b),notificationsFeed&&(notificationsFeed[_0x33ae17(0x2c6)+'L']=_0x3b839f),videosGrid&&(videosGrid[_0x33ae17(0x2c6)+'L']=_0x2004e5),console[_0x33ae17(0x202)](_0x33ae17(0x21b)+_0x33ae17(0x201)+_0x33ae17(0x23c)+_0x33ae17(0x235)+_0x33ae17(0x24f)+_0x33ae17(0x205)+'ly:',{'totalItems':_0x25f451[_0x33ae17(0x27e)],'applications':appsGrid?appsGrid[_0x33ae17(0x241)][_0x33ae17(0x27e)]:0x0,'governmentServices':governmentGrid?governmentGrid[_0x33ae17(0x241)][_0x33ae17(0x27e)]:0x0,'tollNumbers':tollGrid?tollGrid['children'][_0x33ae17(0x27e)]:0x0,'notifications':notificationsFeed?notificationsFeed[_0x33ae17(0x241)][_0x33ae17(0x27e)]:0x0,'videos':videosGrid?videosGrid[_0x33ae17(0x241)][_0x33ae17(0x27e)]:0x0});}catch(_0x3b4664){console[_0x33ae17(0x26f)](_0x33ae17(0x21b)+_0x33ae17(0x30d)+'al\x20Unive'+_0x33ae17(0x2a1)+'\x20loading'+'\x20failed:',_0x3b4664);}}function _0x19bf(_0x5c4ba4,_0x38100a){_0x5c4ba4=_0x5c4ba4-0x1ee;const _0xac28a3=_0xac28();let _0x19bfa2=_0xac28a3[_0x5c4ba4];if(_0x19bf['WPyfwi']===undefined){var _0x59af33=function(_0x376c0d){const _0x21810a='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x14fabe='',_0x32d0be='';for(let _0x4c106f=0x0,_0x3ca37a,_0x55f964,_0x743461=0x0;_0x55f964=_0x376c0d['charAt'](_0x743461++);~_0x55f964&&(_0x3ca37a=_0x4c106f%0x4?_0x3ca37a*0x40+_0x55f964:_0x55f964,_0x4c106f++%0x4)?_0x14fabe+=String['fromCharCode'](0xff&_0x3ca37a>>(-0x2*_0x4c106f&0x6)):0x0){_0x55f964=_0x21810a['indexOf'](_0x55f964);}for(let _0x11b34a=0x0,_0x39aee9=_0x14fabe['length'];_0x11b34a<_0x39aee9;_0x11b34a++){_0x32d0be+='%'+('00'+_0x14fabe['charCodeAt'](_0x11b34a)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x32d0be);};_0x19bf['ciTmEi']=_0x59af33,_0x19bf['KeJzAj']={},_0x19bf['WPyfwi']=!![];}const _0x5603a9=_0xac28a3[0x0];_0x19bf['WKjPBC']!==_0x5603a9&&(_0x19bf['KeJzAj']={},_0x19bf['WKjPBC']=_0x5603a9);const _0x27a4b6=_0x19bf['KeJzAj'][_0x5c4ba4];return _0x27a4b6===undefined?(_0x19bfa2=_0x19bf['ciTmEi'](_0x19bfa2),_0x19bf['KeJzAj'][_0x5c4ba4]=_0x19bfa2):_0x19bfa2=_0x27a4b6,_0x19bfa2;}let deferredPrompt=null;function isPWAInstalled(){const _0x52df41=_0x450112;return window[_0x52df41(0x311)+'ia'](_0x52df41(0x299)+_0x52df41(0x300)+_0x52df41(0x2bd)+'e)')[_0x52df41(0x315)]||!0x0===window[_0x52df41(0x274)+'r'][_0x52df41(0x2b8)+'ne'];}function updateBackButtonVisibility(){const _0x4ae8f9=_0x450112;backButton&&(backButton[_0x4ae8f9(0x1f9)]=isPWAInstalled());}backButton&&(updateBackButtonVisibility(),backButton[_0x450112(0x2b0)+'Listener'](_0x450112(0x288),()=>{const _0x4a5598=_0x450112;isPWAInstalled()||(window['history'][_0x4a5598(0x27e)]>0x1?window[_0x4a5598(0x2c0)][_0x4a5598(0x2a8)]():window[_0x4a5598(0x223)]['assign']('https://'+_0x4a5598(0x298)+_0x4a5598(0x335)+_0x4a5598(0x250)));}));const standaloneMedia=window[_0x450112(0x311)+'ia']('(display'+_0x450112(0x300)+_0x450112(0x2bd)+'e)');function _0xac28(){const _0x98e486=['yxLLCLDYyxa','y2fJAgu','zxiIcIaGica','Bgf6Eq','zejHzgDLiJ4','ywrK','ica8zgL2igm','pc9KAxy+cIa','C3rYAwn0lw8','B25LCNjVCJ0','AwzYyw1L','t3bLBIbtzxi','BIikicaGica','Cgf0Ag5HBwu','y2XHC3m9iMe','psjJyxjKqNu','icaGid4kica','vvbeqvrf','icaGihrHyMK','B2TPzs5JB20','DwjLlMnVBq','ywXSyxrPB24','icaGigrHDge','icaGpc9IDxq','ywXS','y2XHC3m9iNy','CMvWBgfJzum','C3jJpsDODhq','CZ0IzMvHDhu','DhjPBq','y2XHC3noyw0','icaGihjVBgu','zw4Ty3jVC3m','ica8l3nWyw4','BhqUANbNjZS','igzHAwXLzdO','DgvKlw1LzgK','idXKAxyGy2W','icaGpc9WpGO','pGOGicaGica','icaGicaGige','zwzHDwX0','psjHChbdyxi','icdILRykicaGia','DgvSoG','icaGidWVzgK','su1h','icaGpc9OmZ4','icaGicaGyxi','Ew91DhuUyMu','sw5MBYi+cGO','idXKAxykica','icaGicaGigm','BMvY','icaGihnYyZ0','lw1Vzgu6ihm','BMrLEd0Imci','y29KAw5Npsi','C3rHDhvZ','CxvLCNLtzwW','B3v0y29Tzq','l2LJB25Zl2K','AwnVBG','AxyGy2XHC3m','CMfTCW','yxbWAw5ZDge','pc9KAxy+cGO','DMLJzq','zhuGrgLNAxq','Bg9HzgLUzW','yxvUy2HcDxq','ExbLpsjIDxq','Bwf0y2Hnzwq','icaGicaGidW','BgfZCZ0IzMu','q2fYzca','Bwf0y2HLCW','DJ4kcIaGica','icaGpgrPDIa','CZ0IDMLKzw8','CMvTB3zL','DMLKzw9dyxi','y2f0Aw9Ur2W','BM90AwzPy2e','Axy+cGOGica','w2rHDgeTDxi','tK9x','tgLZDgvUzxi','DxjS','l2j1DhrVBJ4','ntrVC3PwwKC','BNrhCMLK','D2fYBG','ANnVBG','BhnJCMvLBG','ywnJzwXLCM8','C3m9iMfWCfq','C2HVD0LUC3q','iMXHENKIcIa','pGOkicaGica','BgW7DgHPCY4','pgLTzWOGica','B24kicaGica','Et0XjNbSyxK','pgrPDIbJBge','Aw9U','BIbHCNjHEq','lNzPzgvVugW','Ds52AwrOD2e','y2HHBMDL','ze5VCM1HBa','y29Ulte5mI4','Cci+cGOGica','DxjSpsi','mti2ntu0nJDisefADLm','AweTBgfIzwW','y29Tl3zPlW','igrLy29KAw4','nZGZoduYDLrrs2Df','pc9IDxr0B24','icaGica8l3a','ww91vhvIzsa','AgLKzgvU','Ds5Izq','mtaZmJCXmfflqNvqsW','Dg9UiGOGica','igrHDgeTDxi','yxr1CMvKq28','y3jLyxrLrwW','iMfWCeLJB24','zhuGvMLSBge','Bg9N','DgfYz2v0','Ag9ZDg5HBwu','y2nLC3nMDwW','pc9WpGOkica','zMLSDgvY','pJWVzgL2pGO','yxnZpsjHCha','zMfSBgjHy2S','Ew91DhvIzq','yMfKz2u','cGOGicaGica','zMvHDhvYzwq','mZ4kcIaGica','iGOGicaGica','ywrKtgLZDgu','y2f0zwDVCNK','C2LUBgLUzt0','y3r1CMuTAw4','DJ4kcGOGica','DxrVCgXHEtS','t3bLBIbbCha','y29T','AwzPy2f0Aw8','l2rPDJ4kcIa','vgfTAwWGtMe','y29UDgfPBNm','icaGia','ovrYwLDnBa','yxaIpGOkica','BNvTyMvY','DMLKzw8','DIbJBgfZCZ0','Bg9JyxrPB24','DMLKzw9uAhu','icaGicaGia','DhvYzwrdyxi','icaGicaG','y2XHC3m9iMW','C3jJ','Bwv0zxi7ige','mJmYmtG0oejYwhDquW','ica+cGOGica','iJ4kcIaGica','DMLKzw9Zr3i','As55DgLTzY4','DgLTzq','idXPBwCkica','yxbWvgfNiJ4','pgj1DhrVBGO','ignSAxbIB2e','BcbKyxrHigW','q29UDgvUDci','zw1LBNq','BgfZCZ0Iyxa','icaGicaGigq','icaGicaGzgu','Dg9UpGOkica','z2uGug9YDge','yxnZAwDU','icaGicaGihq','cIaGica8zgK','Bg9HzgLUzZ0','y2HPBgrYzw4','yxn5BMmIcIa','zwn0B3i','mszYzwW9mcy','Cg5N','B250ywLUige','AhjLzG','DgLTzY5JB20','AwrLB1bVC3q','zgL2pGOkica','lNzPzgvVq2e','idXOmZ4','pha+cIaGica','BwfNzvDYyxa','B2fKzwqGC3u','yw4Uy29TlW','z292zxjUBwu','DYi+pc9KAxy','oYbLBMnYExa','BgfZCZ0IDMK','zs5JB20','B3CIpJWVzgK','icaGicaGica','zw5dyxjKqNq','zqOGicaGica','yxbW','zgf0yxnLDa','icaGica8l2q','icaGica8zgK','n0TPz29IAq','DgfNtMfTzq','Dxr0B25ZiJ4','C3bSAxq','DgLJBgu+cIa','AgLSzhjLBG','DgL0Bgu','l2HXzgvMyxu','icaGpGOkica','zt0IyNv0Dg8','Ahr0Chm6lY8','y2XVC2vZDa','CMvKr2XVDYi','CZ0Iy2fYzei','ywXSB3DgDwW','DxnLCKnOB2K','BNrcEuLK','zxjYB3i','BgXLza','icaGica8l2G','B3rPzMLJyxq','icbKyxrHlxa','BMf2AwDHDg8','yNv0Dg9UiGO','iMvHz2vYiGO','y2XHC3m9iMy','icaGpha+cIa','l2vTyMvKlW','CenHCMrhBg8','icbpCgvUieu','BNrLBNqIpGO','y2XHC3nmAxm','BgvUz3rO','icaGicaGpgq','mteWmteWohDfDxHQBa','EhbLCMLLBMm','psjUB3rPzMK','DhrVBNmIpGO','C2vHCMnOuge','zgL2ignSyxm','zwqG','oYb3zwiTC2G','y2XPy2S','Bs55B3v0Dwi','iNrOAxmUB24','icbHBhq9iIi','ufDbigLUC3q','BIbTDxn0igm','zgvZy3jPChq','DgLVBG','CMvMzxjYzxi','lxzPzgvVlwK','Aw5ZDgfSBei','idXHCNrPy2W','yxbWCY5QC28','zwf0DxjLzeK','y29WztSGCgK','Dg9SBa','DgfTAwXUywq','kgrPC3bSyxK','mu9JA1Djwq','Chm6lY9PlNK','id4kcIaGica','icbJBgfZCZ0','Ag9Uzt0I','idXOmZ4kica','BMfTzq','CNnLigrHDge','icaGica','C3rHBgXWCM8','yZ0I','ChjLDMvUDeq','icaGidXKAxy','zfnOB3j0','yMfJAW','icaGicb0Exa','vvjmoG','ignSyxnZpsi','nZeWndKYC3vwuvn1','icb0ExbLpsi','icaGzgf0ys0','DMLKzw9qBge','ywrKrxzLBNq','icaG','C2HVCNrZ','icaG8j+tNIbdywW','l21HEhjLC2q','Aw1NcIaGica','mZyXnJqWqKT0D1zm','zZ0Iyxn5BMm','C3rHBMrHBg8','DwjLlw5Vy28','y2f0Aw9Uvg8','yxnZpsjUB3q','cIaGicaGica','DgfUzgfSB24','ugXHEwvYv3i','BLrPBwuIpGO','AgLZDg9YEq','Bd0I','icaGignSyxm','z2v0rwXLBwu','psjIDxr0B24','lNzPzgvVug8','Aw5Uzxjive0','ica8yNv0Dg8','icaGpgj1Dhq'];_0xac28=function(){return _0x98e486;};return _0xac28();}standaloneMedia[_0x450112(0x2b0)+'Listener']?standaloneMedia[_0x450112(0x2b0)+'Listener'](_0x450112(0x336),updateBackButtonVisibility):standaloneMedia['addListe'+'ner']&&standaloneMedia[_0x450112(0x211)+_0x450112(0x2fe)](_0x450112(0x336),updateBackButtonVisibility),window[_0x450112(0x2b0)+_0x450112(0x320)]('beforein'+_0x450112(0x2a3)+'mpt',_0x52f149=>{const _0x48189d=_0x450112;_0x52f149[_0x48189d(0x2a5)+_0x48189d(0x2f2)](),deferredPrompt=_0x52f149,installBtn&&!isPWAInstalled()&&installBtn[_0x48189d(0x27d)+'t'][_0x48189d(0x2ce)](_0x48189d(0x32a)+_0x48189d(0x2e1));}),installBtn&&installBtn[_0x450112(0x2b0)+_0x450112(0x320)](_0x450112(0x288),async()=>{const _0x11ad51=_0x450112;if(!deferredPrompt)return;const _0x4c8c87=deferredPrompt;deferredPrompt=null;try{await _0x4c8c87['prompt'](),'accepted'===(await _0x4c8c87[_0x11ad51(0x26d)+'ce'])[_0x11ad51(0x305)]&&installBtn[_0x11ad51(0x27d)+'t']['remove']('showInst'+_0x11ad51(0x2e1));}catch(_0x2f3ed3){console['error'](_0x11ad51(0x28c)+_0x11ad51(0x2de)+_0x11ad51(0x2ec),_0x2f3ed3);}}),window['addEvent'+_0x450112(0x320)](_0x450112(0x30a)+_0x450112(0x270),()=>{const _0x470d8d=_0x450112;deferredPrompt=null,installBtn&&installBtn[_0x470d8d(0x27d)+'t'][_0x470d8d(0x319)](_0x470d8d(0x32a)+'all'),updateBackButtonVisibility();}),document[_0x450112(0x2b0)+_0x450112(0x320)]('error',_0x4ac507=>{const _0x81e5bf=_0x450112,_0x2e1b8c=_0x4ac507['target'];!_0x2e1b8c||_0x81e5bf(0x2f7)!==_0x2e1b8c[_0x81e5bf(0x25f)]||_0x2e1b8c[_0x81e5bf(0x27d)+'t'][_0x81e5bf(0x21c)](_0x81e5bf(0x224)+'mbnail')||_0x2e1b8c[_0x81e5bf(0x25b)][_0x81e5bf(0x20a)]||(_0x2e1b8c[_0x81e5bf(0x25b)][_0x81e5bf(0x20a)]='1',_0x2e1b8c[_0x81e5bf(0x229)]=_0x81e5bf(0x306)+_0x81e5bf(0x1ee)+_0x81e5bf(0x245));},!0x0),document[_0x450112(0x2b0)+_0x450112(0x320)](_0x450112(0x288),_0x1108f2=>{const _0x4912b5=_0x450112,_0x44225d=_0x1108f2[_0x4912b5(0x203)][_0x4912b5(0x269)](_0x4912b5(0x2c5)+'ster');if(!_0x44225d)return;const _0x4fc013=_0x44225d[_0x4912b5(0x269)](_0x4912b5(0x24b)+'rd');if(!_0x4fc013)return;const _0x4cfbb9=_0x4fc013[_0x4912b5(0x304)+_0x4912b5(0x243)](_0x4912b5(0x334)+_0x4912b5(0x2c9)),_0x2e204b=_0x4fc013[_0x4912b5(0x25b)]['videoSrc'];if(!_0x4cfbb9||!_0x2e204b)return;const _0x3383c1=document[_0x4912b5(0x1ff)+_0x4912b5(0x237)](_0x4912b5(0x2d3));_0x3383c1[_0x4912b5(0x2e7)+'e']=_0x4912b5(0x2af)+'yer',_0x3383c1[_0x4912b5(0x229)]=_0x2e204b,_0x3383c1[_0x4912b5(0x264)]=_0x4912b5(0x1f8)+'video',_0x3383c1[_0x4912b5(0x30e)]=_0x4912b5(0x2cc),_0x3383c1['allow']=_0x4912b5(0x328)+_0x4912b5(0x22a)+_0x4912b5(0x216)+_0x4912b5(0x234)+'rd-write'+_0x4912b5(0x253)+_0x4912b5(0x2ed)+'a;\x20gyros'+_0x4912b5(0x296)+_0x4912b5(0x214)+'-picture'+_0x4912b5(0x287)+'are',_0x3383c1[_0x4912b5(0x26c)+_0x4912b5(0x327)]=!0x0,_0x3383c1[_0x4912b5(0x290)+'Policy']=_0x4912b5(0x2d1)+'rigin-wh'+_0x4912b5(0x2e9)+'-origin',_0x4cfbb9[_0x4912b5(0x2e3)+_0x4912b5(0x263)](_0x3383c1);}),document[_0x450112(0x2b0)+_0x450112(0x320)](_0x450112(0x288),_0x465f77=>{const _0x4e839f=_0x450112,_0x579a57=_0x465f77[_0x4e839f(0x203)];if(!_0x579a57||!_0x579a57['closest'])return;const _0x4d173a=_0x579a57[_0x4e839f(0x269)](_0x4e839f(0x31e)+'l],[data'+'-phone]');if(!_0x4d173a)return;const {url:_0x93e30e,phone:_0x5aae2d}=_0x4d173a[_0x4e839f(0x25b)];_0x93e30e?window[_0x4e839f(0x223)][_0x4e839f(0x23d)](_0x93e30e):_0x5aae2d&&(window['location'][_0x4e839f(0x247)]=_0x4e839f(0x2f5)+_0x5aae2d);}),loadData();
+
+/* =========================================
+   TAMIL NADU DIGITAL UNIVERSE
+   APP.JS
+   FINAL PRODUCTION VERSION
+========================================= */
+
+
+/* =========================================
+   ELEMENTS
+========================================= */
+
+const installBtn =
+  document.getElementById("installBtn");
+
+const backButton =
+  document.getElementById("backButton");
+
+const appsGrid =
+  document.getElementById("appsGrid");
+
+const featuredApp =
+  document.getElementById("featuredApp");
+
+const notificationsFeed =
+  document.getElementById("notificationsFeed");
+
+const governmentGrid =
+  document.getElementById("governmentGrid");
+
+const tollGrid =
+  document.getElementById("tollGrid");
+
+const videosGrid =
+  document.getElementById("videosGrid");
+
+
+/* =========================================
+   CARD RENDERERS
+========================================= */
+
+const render = (() => {
+
+  const card = (item, buttonText) => `
+    <div class="appCard">
+
+      <div class="appCardGlow"></div>
+
+      <img
+        src="${item.icon}"
+        alt="${item.name}"
+        class="appIcon"
+        loading="lazy"
+        decoding="async"
+      >
+
+      <div class="appInfo">
+
+        <div class="appTag">
+          ${item.category}
+        </div>
+
+        <h3>${item.name}</h3>
+
+        <p>${item.description}</p>
+
+        <div class="cardButtons">
+
+          <button
+            class="openCardBtn"
+            type="button"
+            data-url="${item.url}"
+          >
+            ${buttonText}
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+  `;
+
+
+  return {
+
+    app(item) {
+      return card(item, "Open App");
+    },
+
+
+    government(item) {
+      return card(item, "Open Service");
+    },
+
+
+    toll(item) {
+      return `
+        <div
+          class="appCard"
+          data-phone="${item.number}"
+          role="button"
+          tabindex="0"
+        >
+
+          <div class="appCardGlow"></div>
+
+          <div class="appInfo">
+
+            <div class="appTag">
+              ${item.icon}
+            </div>
+
+            <h3>
+              ${item.title}
+            </h3>
+
+            <p>
+              ${item.description}
+            </p>
+
+            <div class="cardButtons">
+
+              <button
+                class="launchButton"
+                type="button"
+              >
+                📞 Call ${item.number}
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+      `;
+    },
+
+
+    featured(item) {
+      return `
+        <div class="featuredCard">
+
+          <div class="featuredGlow"></div>
+
+          <div class="featuredImageWrap">
+
+            <img
+              src="${item.icon}"
+              alt="${item.name}"
+              loading="eager"
+              decoding="async"
+            >
+
+          </div>
+
+          <div class="featuredContent">
+
+            <div class="featuredBadge">
+              ${item.badge || "FEATURED"}
+            </div>
+
+            <h3>
+              ${item.name}
+            </h3>
+
+            <p>
+              ${item.description}
+            </p>
+
+            <div class="cardButtons">
+
+              <button
+                class="launchButton"
+                type="button"
+                data-url="${item.url}"
+              >
+                Open Experience
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+      `;
+    },
+
+
+    notification(item) {
+      return `
+        <div
+          class="notificationCard"
+          data-url="${item.url || ""}"
+          role="button"
+          tabindex="0"
+        >
+
+          <div class="notificationGlow"></div>
+
+          <div class="notificationTop">
+
+            <div class="notificationBadge">
+              ${item.badge || "UPDATE"}
+            </div>
+
+            <div class="notificationTime">
+              ${item.time || "NOW"}
+            </div>
+
+          </div>
+
+          <h3>
+            ${item.title}
+          </h3>
+
+          <p>
+            ${item.description}
+          </p>
+
+        </div>
+      `;
+    },
+
+
+    video(item) {
+
+      const youtubeUrl =
+        String(item.youtube || "").trim();
+
+      if (!youtubeUrl) {
+        return "";
+      }
+
+
+      /*
+       * Detect YouTube video ID
+       */
+
+      let videoId = "";
+
+      let isShort = false;
+
+
+      try {
+
+        const url =
+          new URL(youtubeUrl);
+
+
+        /*
+         * YouTube Shorts
+         */
+
+        if (
+          url.hostname === "www.youtube.com" ||
+          url.hostname === "youtube.com" ||
+          url.hostname === "m.youtube.com"
+        ) {
+
+          const parts =
+            url.pathname
+              .split("/")
+              .filter(Boolean);
+
+
+          if (
+            parts[0] === "shorts" &&
+            parts[1]
+          ) {
+
+            videoId =
+              parts[1];
+
+            isShort = true;
+
+          }
+
+
+          /*
+           * Normal watch URL
+           */
+
+          if (
+            !videoId &&
+            url.pathname === "/watch"
+          ) {
+
+            videoId =
+              url.searchParams.get("v") || "";
+
+          }
+
+
+          /*
+           * Embed URL
+           */
+
+          if (
+            !videoId &&
+            parts[0] === "embed" &&
+            parts[1]
+          ) {
+
+            videoId =
+              parts[1];
+
+          }
+
+        }
+
+
+        /*
+         * youtu.be URL
+         */
+
+        if (
+          !videoId &&
+          (
+            url.hostname === "youtu.be" ||
+            url.hostname === "www.youtu.be"
+          )
+        ) {
+
+          videoId =
+            url.pathname
+              .split("/")
+              .filter(Boolean)[0] || "";
+
+        }
+
+      }
+
+      catch (error) {
+
+        console.warn(
+          "Invalid YouTube URL:",
+          youtubeUrl
+        );
+
+        return "";
+
+      }
+
+
+      /*
+       * Clean video ID
+       */
+
+      videoId =
+        videoId
+          .split("?")[0]
+          .split("&")[0]
+          .trim();
+
+
+      if (!videoId) {
+        return "";
+      }
+
+
+      /*
+       * Official privacy-enhanced YouTube embed
+       */
+
+      const embedUrl =
+        "https://www.youtube-nocookie.com/embed/" +
+        encodeURIComponent(videoId) +
+        "?autoplay=1" +
+        "&playsinline=1" +
+        "&rel=0" +
+        "&modestbranding=1";
+
+
+      /*
+       * YouTube thumbnail
+       *
+       * We show only the thumbnail initially.
+       * The iframe is created after the user clicks.
+       */
+
+      const thumbnail =
+        "https://i.ytimg.com/vi/" +
+        encodeURIComponent(videoId) +
+        "/maxresdefault.jpg";
+
+
+      return `
+        <article
+          class="videoCard ${
+            isShort
+              ? "videoCardShort"
+              : "videoCardNormal"
+          }"
+          data-video-id="${videoId}"
+          data-video-src="${embedUrl}"
+        >
+
+          <div class="videoPlayerWrap">
+
+            <button
+              class="videoPoster"
+              type="button"
+              aria-label="Play ${item.title || "video"}"
+            >
+
+              <img
+                src="${thumbnail}"
+                alt=""
+                class="videoThumbnail"
+                loading="lazy"
+                decoding="async"
+                onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${encodeURIComponent(videoId)}/hqdefault.jpg';"
+              >
+
+              <span
+                class="videoPlayButton"
+                aria-hidden="true"
+              >
+                ▶
+              </span>
+
+            </button>
+
+          </div>
+
+
+          <div class="videoContent">
+
+            ${
+              item.title
+                ? `
+                  <h3>
+                    ${item.title}
+                  </h3>
+                `
+                : ""
+            }
+
+            ${
+              item.description
+                ? `
+                  <p>
+                    ${item.description}
+                  </p>
+                `
+                : ""
+            }
+
+          </div>
+
+        </article>
+      `;
+    }
+
+  };
+
+})();
+
+
+/* =========================================
+   LOAD DATA
+========================================= */
+
+async function loadData() {
+
+  try {
+
+    const response =
+      await fetch("apps.json", {
+        cache: "default"
+      });
+
+
+    if (!response.ok) {
+
+      throw new Error(
+        `apps.json returned ${response.status}`
+      );
+
+    }
+
+
+    const data =
+      await response.json();
+
+
+    if (!Array.isArray(data)) {
+
+      throw new Error(
+        "apps.json must contain an array"
+      );
+
+    }
+
+
+    /* -------------------------------------
+       HTML BUFFERS
+    ------------------------------------- */
+
+    let featuredHtml = "";
+
+    let appsHtml = "";
+
+    let governmentHtml = "";
+
+    let tollHtml = "";
+
+    let notificationHtml = "";
+
+    let videosHtml = "";
+
+
+    /* -------------------------------------
+       SINGLE DATA PASS
+    ------------------------------------- */
+
+    for (const item of data) {
+
+      if (
+        !item ||
+        typeof item !== "object"
+      ) {
+
+        continue;
+
+      }
+
+
+      /* -----------------------------------
+         VIDEOS
+      ----------------------------------- */
+
+      if (
+        item.type === "video"
+      ) {
+
+        videosHtml +=
+          render.video(item);
+
+        continue;
+
+      }
+
+
+      /* -----------------------------------
+         NOTIFICATIONS
+      ----------------------------------- */
+
+      if (
+        item.time !== undefined
+      ) {
+
+        notificationHtml +=
+          render.notification(item);
+
+        continue;
+
+      }
+
+
+      /* -----------------------------------
+         TOLL / IMPORTANT NUMBERS
+      ----------------------------------- */
+
+      if (
+        item.number !== undefined
+      ) {
+
+        tollHtml +=
+          render.toll(item);
+
+        continue;
+
+      }
+
+
+      /* -----------------------------------
+         APPLICATIONS
+      ----------------------------------- */
+
+      if (
+        item.featured !== undefined
+      ) {
+
+        appsHtml +=
+          render.app(item);
+
+
+        if (
+          item.featured === true
+        ) {
+
+          featuredHtml =
+            render.featured(item);
+
+        }
+
+
+        continue;
+
+      }
+
+
+      /* -----------------------------------
+         GOVERNMENT SERVICES
+      ----------------------------------- */
+
+      governmentHtml +=
+        render.government(item);
+
+    }
+
+
+    /* -------------------------------------
+       RENDER ALL CONTENT
+    ------------------------------------- */
+
+    if (
+      featuredApp &&
+      featuredHtml
+    ) {
+
+      featuredApp.innerHTML =
+        featuredHtml;
+
+    }
+
+
+    if (appsGrid) {
+
+      appsGrid.innerHTML =
+        appsHtml;
+
+    }
+
+
+    if (governmentGrid) {
+
+      governmentGrid.innerHTML =
+        governmentHtml;
+
+    }
+
+
+    if (tollGrid) {
+
+      tollGrid.innerHTML =
+        tollHtml;
+
+    }
+
+
+    if (notificationsFeed) {
+
+      notificationsFeed.innerHTML =
+        notificationHtml;
+
+    }
+
+
+    if (videosGrid) {
+
+      videosGrid.innerHTML =
+        videosHtml;
+
+    }
+
+
+    console.log(
+      "Tamil Nadu Village Portal data loaded successfully:",
+      {
+        totalItems: data.length,
+        applications: appsGrid
+          ? appsGrid.children.length
+          : 0,
+        governmentServices: governmentGrid
+          ? governmentGrid.children.length
+          : 0,
+        tollNumbers: tollGrid
+          ? tollGrid.children.length
+          : 0,
+        notifications: notificationsFeed
+          ? notificationsFeed.children.length
+          : 0,
+        videos: videosGrid
+          ? videosGrid.children.length
+          : 0
+      }
+    );
+
+  }
+
+  catch (error) {
+
+    console.error(
+      "Tamil Nadu Digital Universe data loading failed:",
+      error
+    );
+
+  }
+
+}
+
+
+/* =========================================
+   PWA INSTALL
+========================================= */
+
+let deferredPrompt = null;
+
+
+/* -----------------------------------------
+   CHECK PWA INSTALLATION
+----------------------------------------- */
+
+function isPWAInstalled() {
+
+  return (
+
+    window.matchMedia(
+      "(display-mode: standalone)"
+    ).matches ||
+
+    window.navigator.standalone === true
+
+  );
+
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+/*
+ * Hide the back button when the portal
+ * is running as an installed PWA.
+ */
+
+function updateBackButtonVisibility() {
+
+  if (!backButton) {
+    return;
+  }
+
+  backButton.hidden =
+    isPWAInstalled();
+
+}
+
+
+/*
+ * Back button navigation.
+ *
+ * Use browser history when available.
+ * Otherwise return to the Tamil Nadu
+ * village search homepage.
+ */
+
+if (backButton) {
+
+  updateBackButtonVisibility();
+
+  backButton.addEventListener(
+    "click",
+    () => {
+
+      if (isPWAInstalled()) {
+        return;
+      }
+
+      if (window.history.length > 1) {
+
+        window.history.back();
+
+      } else {
+
+        window.location.assign(
+          "https://tamilnadu.vidhwaan.com/"
+        );
+
+      }
+
+    }
+  );
+
+}
+
+
+/*
+ * Update visibility if display mode changes.
+ */
+
+const standaloneMedia =
+  window.matchMedia(
+    "(display-mode: standalone)"
+  );
+
+if (standaloneMedia.addEventListener) {
+
+  standaloneMedia.addEventListener(
+    "change",
+    updateBackButtonVisibility
+  );
+
+} else if (standaloneMedia.addListener) {
+
+  standaloneMedia.addListener(
+    "change",
+    updateBackButtonVisibility
+  );
+
+}
+
+
+/* -----------------------------------------
+   INSTALL PROMPT
+----------------------------------------- */
+
+window.addEventListener(
+  "beforeinstallprompt",
+  event => {
+
+    event.preventDefault();
+
+    deferredPrompt = event;
+
+    if (
+      installBtn &&
+      !isPWAInstalled()
+    ) {
+
+      installBtn.classList.add(
+        "showInstall"
+      );
+
+    }
+
+  }
+);
+
+
+/* -----------------------------------------
+   INSTALL BUTTON
+----------------------------------------- */
+
+if (installBtn) {
+
+  installBtn.addEventListener(
+    "click",
+    async () => {
+
+      if (!deferredPrompt) {
+
+        return;
+
+      }
+
+      const promptEvent =
+        deferredPrompt;
+
+      deferredPrompt = null;
+
+      try {
+
+        await promptEvent.prompt();
+
+        const result =
+          await promptEvent.userChoice;
+
+        if (
+          result.outcome === "accepted"
+        ) {
+
+          installBtn.classList.remove(
+            "showInstall"
+          );
+
+        }
+
+      }
+
+      catch (error) {
+
+        console.error(
+          "PWA installation failed:",
+          error
+        );
+
+      }
+
+    }
+  );
+
+}
+
+
+/* -----------------------------------------
+   APP INSTALLED
+----------------------------------------- */
+
+window.addEventListener(
+  "appinstalled",
+  () => {
+
+    deferredPrompt = null;
+
+    if (installBtn) {
+
+      installBtn.classList.remove(
+        "showInstall"
+      );
+
+    }
+
+    updateBackButtonVisibility();
+
+  }
+);
+
+
+/* =========================================
+   IMAGE FALLBACK
+========================================= */
+
+document.addEventListener(
+  "error",
+  event => {
+
+    const image =
+      event.target;
+
+    if (
+      image &&
+      image.tagName === "IMG" &&
+      !image.classList.contains("videoThumbnail") &&
+      !image.dataset.fallback
+    ) {
+
+      image.dataset.fallback = "1";
+
+      image.src =
+        "/icons/icon-192.png";
+
+    }
+
+  },
+  true
+);
+
+
+/* =========================================
+   VIDEO PLAYER
+========================================= */
+
+document.addEventListener(
+  "click",
+  event => {
+
+    const poster =
+      event.target.closest(
+        ".videoPoster"
+      );
+
+
+    if (!poster) {
+      return;
+    }
+
+
+    const card =
+      poster.closest(
+        ".videoCard"
+      );
+
+
+    if (!card) {
+      return;
+    }
+
+
+    const playerWrap =
+      card.querySelector(
+        ".videoPlayerWrap"
+      );
+
+
+    const videoSrc =
+      card.dataset.videoSrc;
+
+
+    if (
+      !playerWrap ||
+      !videoSrc
+    ) {
+
+      return;
+
+    }
+
+
+    /*
+     * Create the official YouTube
+     * iframe only after user clicks.
+     */
+
+    const iframe =
+      document.createElement("iframe");
+
+
+    iframe.className =
+      "videoPlayer";
+
+
+    iframe.src =
+      videoSrc;
+
+
+    iframe.title =
+      "YouTube video";
+
+
+    iframe.loading =
+      "lazy";
+
+
+    iframe.allow =
+      "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+
+
+    iframe.allowFullscreen =
+      true;
+
+
+    iframe.referrerPolicy =
+      "strict-origin-when-cross-origin";
+
+
+    playerWrap.replaceChildren(
+      iframe
+    );
+
+  }
+);
+
+
+/* =========================================
+   GLOBAL CLICK HANDLER
+========================================= */
+
+document.addEventListener(
+  "click",
+  event => {
+
+    const target =
+      event.target;
+
+    if (
+      !target ||
+      !target.closest
+    ) {
+
+      return;
+
+    }
+
+    const element =
+      target.closest(
+        "[data-url],[data-phone]"
+      );
+
+    if (!element) {
+
+      return;
+
+    }
+
+
+    const {
+      url,
+      phone
+    } = element.dataset;
+
+
+    /* -------------------------------------
+       OPEN URL
+    ------------------------------------- */
+
+    if (url) {
+
+      window.location.assign(url);
+
+      return;
+
+    }
+
+
+    /* -------------------------------------
+       CALL PHONE
+    ------------------------------------- */
+
+    if (phone) {
+
+      window.location.href =
+        "tel:" + phone;
+
+    }
+
+  }
+);
+
+
+/* =========================================
+   INITIALIZE VILLAGE PORTAL
+========================================= */
+
+loadData();
